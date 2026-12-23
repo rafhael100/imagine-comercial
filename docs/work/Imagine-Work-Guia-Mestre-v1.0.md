@@ -2,6 +2,8 @@
 
 > **Publicação no GitHub — 23/12/2026.** Consolidação da versão 1.0. Referências por assunto: [Social](../social/Imagine-Social-Definicao-Comercial-v1.0.md), [catálogo JSON](../social/Imagine-Social-Catalogo-v1.0.json) e [Operador de Voz](https://github.com/rafhael100/imagine-ai-agents/blob/main/docs/operador-de-voz/Imagine-Operador-de-Voz-Especificacao-Work-v1.0.md). A cópia pública omite somente o diagnóstico histórico de uma conta específica de WhatsApp; preserva preços, escopos, requisitos e decisões pendentes.
 
+> **Complemento para o Work — 23/12/2026:** ler também [Imagine Social — integração LinkedIn e Perfil da Empresa no Google](../social/Imagine-Social-LinkedIn-Google-Implementacao-Work-v1.0.md). O complemento registra a direção técnica de conectar Páginas de empresas e unidades autorizadas pelo cliente, preparar versões por canal antes do aceite e publicar com rastreabilidade. Preserva esta consolidação comercial v1.0: novos canais, limites de ativos e eventuais adicionais não estão automaticamente incluídos nos preços ou contratos existentes. A documentação não confirma implementação nem aprovação de aplicativos pelas plataformas.
+
 **Versão:** 1.0  
 **Data:** 23/12/2026  
 **Fuso:** America/Sao_Paulo  
