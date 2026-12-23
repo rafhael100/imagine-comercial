@@ -1,0 +1,426 @@
+{
+  "schema_version": "1.0.0",
+  "catalog_id": "imagine-social-commercial-2026-12-23-v1",
+  "product_id": "imagine_social",
+  "product_name": "Imagine Social",
+  "product_description": "Gerenciamento de redes sociais executado por agentes de IA, com interação e aprovação do cliente pelos sistemas.",
+  "version": "1.0.0",
+  "decision_date": "2026-12-23",
+  "timezone": "America/Sao_Paulo",
+  "locale": "pt-BR",
+  "currency": "BRL",
+  "money_representation": "integer_minor_units",
+  "money_minor_unit": "centavo",
+  "definition_status": "approved_definition",
+  "implementation_status": "pending_implementation",
+  "publication_status": "not_verified",
+  "artifact_purpose": "commercial_reference_for_work",
+  "direct_import_allowed_without_validation": false,
+  "owner": {
+    "name": "Rafhael Lopes Melo",
+    "organization": "Imagine Comunicação Digital"
+  },
+  "decision_origin": {
+    "type": "conversation",
+    "date": "2026-12-23",
+    "summary": "Usuário aprovou documentar os planos e valores após corrigir a operação para agentes de IA, sem reuniões, e solicitou guia separado de voz para implementação posterior pelo Work."
+  },
+  "shared_scope": {
+    "brands_included": 1,
+    "instagram_profiles_included": 1,
+    "facebook_pages_included": 1,
+    "editorial_strategy": "shared_between_included_profiles",
+    "operational_model": "autonomous_ai_agents",
+    "human_meetings_included": false,
+    "onboarding_human_meeting_included": false,
+    "recurring_human_meetings_included": false,
+    "customer_interaction": [
+      "product_platform",
+      "faisca"
+    ],
+    "basic_faisca_access_included": true,
+    "extra_product_purchase_required_for_core_social_workflow": false,
+    "core_workflow": [
+      "guided_briefing",
+      "editorial_planning",
+      "content_production",
+      "independent_review_and_objective_checks",
+      "customer_version_approval",
+      "approved_version_scheduling",
+      "per_network_publication_verification",
+      "reporting_and_recommendations"
+    ],
+    "production_and_distribution_counted_separately": true,
+    "same_original_distributed_to_instagram_and_facebook_counts_as": 1,
+    "all_platform_features_require_implementation_validation": true,
+    "results_guaranteed": false
+  },
+  "shared_format_limits": {
+    "carousel_max_frames_including_cover": 5,
+    "story_unit": "frame",
+    "stories_are_derivatives_of_existing_month_content": true,
+    "story_frames_are_additional_to_feed_originals": true,
+    "reel_max_final_duration_seconds": 45,
+    "reel_max_organized_source_duration_seconds": 300,
+    "reel_source_limit_applies_per": "reel",
+    "reel_includes": [
+      "simple_script",
+      "recording_guidance",
+      "cuts",
+      "captions",
+      "cover"
+    ],
+    "reel_sources": [
+      "customer_supplied_organized_material",
+      "authorized_assets_within_validated_scope"
+    ],
+    "own_onsite_capture_included": false,
+    "unlimited_ai_video_generation_included": false,
+    "automatic_format_substitution_allowed": false
+  },
+  "billing_terms": {
+    "billing_period": "month",
+    "payment_timing": "advance",
+    "implementation_fee": {
+      "amount_cents": 49000,
+      "charge_type": "one_time_per_brand_implementation",
+      "definition_status": "approved_definition",
+      "includes": [
+        "guided_online_briefing",
+        "initial_profile_diagnosis",
+        "access_organization_and_profile_connection",
+        "editorial_guidelines_and_brand_tone",
+        "initial_visual_templates_from_existing_identity",
+        "first_calendar_setup"
+      ],
+      "human_meeting_included": false,
+      "new_logo_or_complete_visual_identity_included": false
+    },
+    "initial_payment_includes": [
+      "implementation_fee",
+      "first_monthly_fee"
+    ],
+    "production_starts_after_initial_payment": true,
+    "initial_planning_horizon_days": 90,
+    "planning_horizon_creates_minimum_commitment": false,
+    "minimum_commitment_months": null,
+    "first_monthly_fee_grace_period_days": 0,
+    "recurring_due_day": null,
+    "cycle_start_rule": null,
+    "proration_rule": null,
+    "automatic_discount_percent": null,
+    "default_installment_rule": null,
+    "cancellation_rule": null,
+    "adjustment_rule": null,
+    "unused_deliverables_rule": null,
+    "pause_reactivation_rule": null,
+    "unresolved_terms_must_not_be_invented": true,
+    "additional_charges_require_customer_acceptance": true
+  },
+  "approval_and_revisions": {
+    "explicit_customer_approval_required": true,
+    "approval_bound_to_content_version": true,
+    "approval_includes_networks_and_schedule": true,
+    "changed_version_requires_new_approval": true,
+    "silent_approval_allowed": false,
+    "customer_response_reference_business_days": 2,
+    "response_delay_behavior": "remain_pending_and_reschedule_as_needed",
+    "feedback_round": "consolidated_feedback_within_approved_brief",
+    "imagine_error_correction_consumes_round": false,
+    "post_approval_direction_change": "new_request_with_scope_and_possible_charge_disclosed_before_execution",
+    "automatic_unapproved_addon_purchase_allowed": false,
+    "approved_asset_caption_channel_schedule_must_match": true,
+    "schedule_change_requires_explicit_covered_authorization": true
+  },
+  "plans": [
+    {
+      "id": "presenca",
+      "name": "Presença",
+      "monthly_price_cents": 89000,
+      "implementation_fee_cents": 49000,
+      "initial_total_cents": 138000,
+      "billing_period": "month",
+      "commercial_badge": null,
+      "definition_status": "approved_definition",
+      "implementation_status": "pending_implementation",
+      "feed_originals_per_month": 8,
+      "included_format_mix": {
+        "static_posts": 6,
+        "carousels": 2,
+        "reels": 0
+      },
+      "derivative_story_frames_per_month": 4,
+      "revision_rounds_per_piece": 1,
+      "planning": "monthly",
+      "follow_up": [
+        "guided_briefing",
+        "monthly_calendar",
+        "monthly_delivery_and_metrics_summary"
+      ],
+      "recurring_human_meetings": 0,
+      "customer_priorities_collected_via": "platform",
+      "positioning": "Presença profissional e constante."
+    },
+    {
+      "id": "crescimento",
+      "name": "Crescimento",
+      "monthly_price_cents": 149000,
+      "implementation_fee_cents": 49000,
+      "initial_total_cents": 198000,
+      "billing_period": "month",
+      "commercial_badge": "Recomendado",
+      "definition_status": "approved_definition",
+      "implementation_status": "pending_implementation",
+      "feed_originals_per_month": 12,
+      "included_format_mix": {
+        "static_posts": 6,
+        "carousels": 4,
+        "reels": 2
+      },
+      "derivative_story_frames_per_month": 8,
+      "revision_rounds_per_piece": 1,
+      "planning": "monthly",
+      "follow_up": [
+        "guided_briefing",
+        "monthly_calendar",
+        "monthly_delivery_and_metrics_summary",
+        "monthly_results_analysis_and_recommendations",
+        "next_cycle_priorities_collection"
+      ],
+      "recurring_human_meetings": 0,
+      "customer_priorities_collected_via": "platform",
+      "positioning": "Planejamento, conteúdo e vídeos para apresentar a empresa e suas ofertas."
+    },
+    {
+      "id": "autoridade",
+      "name": "Autoridade",
+      "monthly_price_cents": 229000,
+      "implementation_fee_cents": 49000,
+      "initial_total_cents": 278000,
+      "billing_period": "month",
+      "commercial_badge": null,
+      "definition_status": "approved_definition",
+      "implementation_status": "pending_implementation",
+      "feed_originals_per_month": 16,
+      "included_format_mix": {
+        "static_posts": 8,
+        "carousels": 4,
+        "reels": 4
+      },
+      "derivative_story_frames_per_month": 12,
+      "revision_rounds_per_piece": 2,
+      "planning": "monthly_with_thematic_campaigns",
+      "follow_up": [
+        "guided_briefing",
+        "monthly_calendar",
+        "monthly_delivery_and_metrics_summary",
+        "monthly_results_analysis_and_recommendations",
+        "next_cycle_priorities_collection",
+        "fortnightly_campaign_review_and_content_recommendations"
+      ],
+      "recurring_human_meetings": 0,
+      "customer_priorities_collected_via": "platform",
+      "positioning": "Mais conteúdo, mais vídeos e acompanhamento próximo da comunicação."
+    }
+  ],
+  "addons": [
+    {
+      "id": "extra_static_post",
+      "name": "Arte estática extra",
+      "price_mode": "fixed",
+      "amount_cents": 9000,
+      "billing_period": "one_time",
+      "unit": "piece_with_caption",
+      "quantity": 1,
+      "definition_status": "approved_definition",
+      "implementation_status": "pending_implementation"
+    },
+    {
+      "id": "extra_carousel",
+      "name": "Carrossel extra",
+      "price_mode": "fixed",
+      "amount_cents": 16000,
+      "billing_period": "one_time",
+      "unit": "carousel",
+      "quantity": 1,
+      "max_frames_including_cover": 5,
+      "definition_status": "approved_definition",
+      "implementation_status": "pending_implementation"
+    },
+    {
+      "id": "extra_reel",
+      "name": "Reel extra",
+      "price_mode": "fixed",
+      "amount_cents": 25000,
+      "billing_period": "one_time",
+      "unit": "reel",
+      "quantity": 1,
+      "max_final_duration_seconds": 45,
+      "max_organized_source_duration_seconds": 300,
+      "onsite_capture_included": false,
+      "definition_status": "approved_definition",
+      "implementation_status": "pending_implementation"
+    },
+    {
+      "id": "extra_derivative_stories",
+      "name": "Stories derivados extras",
+      "price_mode": "fixed",
+      "amount_cents": 12000,
+      "billing_period": "one_time",
+      "unit": "pack",
+      "quantity": 1,
+      "frames_per_pack": 4,
+      "source": "existing_content",
+      "definition_status": "approved_definition",
+      "implementation_status": "pending_implementation"
+    },
+    {
+      "id": "additional_profile_distribution",
+      "name": "Distribuição em perfil adicional",
+      "price_mode": "starting_at",
+      "minimum_amount_cents": 25000,
+      "amount_cents": null,
+      "billing_period": "month",
+      "unit": "additional_profile",
+      "same_brand_required": true,
+      "same_editorial_strategy_required": true,
+      "validated_channel_operation_required": true,
+      "final_scope_and_price_acceptance_required": true,
+      "definition_status": "approved_reference_floor",
+      "implementation_status": "pending_implementation"
+    },
+    {
+      "id": "public_comment_management",
+      "name": "Gestão de comentários públicos",
+      "price_mode": "starting_at",
+      "minimum_amount_cents": 79000,
+      "amount_cents": null,
+      "billing_period": "month",
+      "delivery_by": "ai_agents",
+      "public_responses_per_month_in_reference_scope": 100,
+      "checks_per_business_day_in_reference_scope": 1,
+      "continuous_monitoring_included": false,
+      "immediate_response_sla_included": false,
+      "private_message_sales_support_included": false,
+      "crisis_or_oncall_support_included": false,
+      "final_scope_and_price_acceptance_required": true,
+      "definition_status": "approved_reference_floor",
+      "implementation_status": "pending_implementation"
+    }
+  ],
+  "exclusions": [
+    "paid_media_budget",
+    "ad_campaign_management_without_imagine_performance_contract",
+    "own_onsite_photo_or_video_capture",
+    "new_logo_and_complete_visual_identity",
+    "special_audiovisual_production",
+    "professional_voice_actor",
+    "complex_animation",
+    "unlimited_deliverables_or_revisions",
+    "unlimited_voice_minutes",
+    "continuous_public_comment_monitoring_without_separate_scope",
+    "private_message_sales_support_without_separate_scope",
+    "guaranteed_sales_reach_followers_or_financial_return"
+  ],
+  "product_relationships": {
+    "imagine_performance": "ad_management_separate_media_budget_separate",
+    "imagine_whatsapp": "service_channel_and_conversations_when_validated",
+    "imagine_crm": "opportunities_proposals_and_sales_when_validated",
+    "imagine_ai_agents": "core_social_agents_included_additional_functions_separately_scoped",
+    "existing_social_assets_reuse": "charge_only_additional_contracted_work",
+    "voice_for_imagine_customers": {
+      "purpose": "support_imagine_products",
+      "status": "planned_requires_eligibility_and_end_to_end_validation",
+      "pricing_in_this_catalog": false
+    },
+    "voice_operator_for_other_companies": {
+      "status": "separate_product_specification",
+      "related_products": [
+        "imagine_whatsapp",
+        "imagine_ai_agents"
+      ],
+      "commercial_price_approved": false,
+      "monthly_price_cents": null,
+      "setup_price_cents": null,
+      "included_minutes": null,
+      "price_per_minute_cents": null,
+      "concurrency_entitlement": null,
+      "undefined_price_means_free": false
+    }
+  },
+  "reference_content_states": [
+    "briefing_pending",
+    "planned",
+    "in_production",
+    "in_review",
+    "awaiting_customer_approval",
+    "changes_requested",
+    "approved",
+    "scheduled",
+    "published",
+    "blocked_pending_resolution"
+  ],
+  "operational_requirements": {
+    "per_network_delivery_status_required": true,
+    "per_version_audit_trail_required": true,
+    "duplicate_operation_prevention_required": true,
+    "source_grounded_business_facts_required": true,
+    "missing_information_behavior": "ask_customer",
+    "expired_connection_behavior": "request_reconnection",
+    "transient_error_behavior": "bounded_retry_then_visible_pending_state",
+    "failed_validation_behavior": "return_for_correction",
+    "success_requires_system_confirmation": true,
+    "absent_result_data_representation": "pending_not_zero",
+    "implementation_may_adapt_state_names": true
+  },
+  "economics": {
+    "prior_human_hours_margin_model_applicable": false,
+    "approved_profit_margin_percent": null,
+    "consumption_dimensions": [
+      "language_and_audio_models",
+      "image_generation",
+      "video_generation_and_editing",
+      "generation_retries",
+      "revisions",
+      "voice_usage_when_enabled",
+      "infrastructure",
+      "storage",
+      "integrations",
+      "maintenance",
+      "taxes",
+      "payment_processing"
+    ],
+    "actual_cost_validation_required": true
+  },
+  "migration_policy": {
+    "target": "new_contracts_after_validated_implementation",
+    "automatically_reprice_existing_contracts": false,
+    "preserve_accepted_catalog_snapshot": true,
+    "renewals_and_plan_changes_require_applicable_conditions_and_version_record": true,
+    "map_legacy_plans_by_price_similarity": false,
+    "use_test_data_prices_as_authority": false,
+    "publication_requires_validation_evidence": true
+  },
+  "unresolved_decisions": [
+    "cancellation_and_adjustment_terms",
+    "cycle_start_and_due_day",
+    "proration",
+    "unused_deliverables_and_credits",
+    "pause_and_reactivation",
+    "discounts_and_installments",
+    "execution_and_service_deadlines",
+    "launch_date",
+    "additional_supported_channels",
+    "operational_usage_limits",
+    "voice_operator_prices_minutes_and_concurrency"
+  ],
+  "sources": {
+    "governing_decision": "User decisions in this conversation on 2026-12-23.",
+    "non_normative_market_references_consulted_on": "2026-12-23",
+    "non_normative_market_references": [
+      "https://www.growboostmarketing.com.br/servicos/gestao-redes-sociais",
+      "https://planoconjunto.com/proposta-social-media-br",
+      "https://byb.ag/agencia-de-social-media/"
+    ]
+  }
+}
