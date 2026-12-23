@@ -24,6 +24,7 @@ Diretrizes transversais:
 
 - [Índice de decisões e orientação ao Work](docs/README.md).
 - [Imagine Social: planos, preços e operação autônoma](docs/social/Imagine-Social-Definicao-Comercial-v1.0.md).
+- [LinkedIn e Perfil da Empresa no Google: orientação de implementação para o Work](docs/social/Imagine-Social-LinkedIn-Google-Implementacao-Work-v1.0.md).
 - [Catálogo estruturado do Social](docs/social/Imagine-Social-Catalogo-v1.0.json).
 - [Guia mestre para implementação futura pelo Work](docs/work/Imagine-Work-Guia-Mestre-v1.0.md).
 - [Operador de Voz: especificação no projeto dos agentes](https://github.com/rafhael100/imagine-ai-agents/blob/main/docs/operador-de-voz/Imagine-Operador-de-Voz-Especificacao-Work-v1.0.md).
