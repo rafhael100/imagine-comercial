@@ -19,3 +19,13 @@ Diretrizes transversais:
 - https://github.com/rafhael100/imagine-portal/issues/99
 - https://github.com/rafhael100/imagine-portal/issues/100
 - https://github.com/rafhael100/imagine-portal/issues/102
+
+## Definições de produtos — 23/12/2026
+
+- [Índice de decisões e orientação ao Work](docs/README.md).
+- [Imagine Social: planos, preços e operação autônoma](docs/social/Imagine-Social-Definicao-Comercial-v1.0.md).
+- [Catálogo estruturado do Social](docs/social/Imagine-Social-Catalogo-v1.0.json).
+- [Guia mestre para implementação futura pelo Work](docs/work/Imagine-Work-Guia-Mestre-v1.0.md).
+- [Operador de Voz: especificação no projeto dos agentes](https://github.com/rafhael100/imagine-ai-agents/blob/main/docs/operador-de-voz/Imagine-Operador-de-Voz-Especificacao-Work-v1.0.md).
+
+Os valores do Social estão documentados; os valores e franquias de voz permanecem pendentes. Esta publicação versiona documentação e não representa atualização do catálogo em produção ou implantação das funcionalidades.
