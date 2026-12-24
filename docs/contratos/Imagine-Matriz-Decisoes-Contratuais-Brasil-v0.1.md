@@ -21,6 +21,18 @@
 - **Limites da decisão:** a possibilidade de contratar por CPF **não** afirma que todos os produtos estão disponíveis, implementados ou adequados a qualquer pessoa física. Não atribuir automaticamente isenções do CDC a contratações por CNPJ nem presumir sua incidência absoluta para todos os CPFs; a natureza da relação importa.
 - **Pendente para próxima decisão:** quem pode vincular juridicamente uma empresa (representante legal, procurador ou outro modelo), qual comprovação exigir e como validar autorização no Imagine Conta e Portal.
 
+## DEC-CONT-003 — Formalização totalmente digital e aceite eletrônico por clique
+
+- **Direção expressa do titular (24/12/2026):** a contratação dos produtos Imagine no Brasil será **100% digital**, sem imprimir, assinar à mão ou digitalizar documentos; o cliente manifestará concordância marcando caixa de aceite na plataforma e confirmando a contratação.
+- **Estado:** **DIREÇÃO COMERCIAL/UX CONFIRMADA EM CONVERSA**; mecanismo probatório, processos, segurança, texto final e suficiência jurídica **a validar e homologar**. Não afirmar que a simples marcação anônima constitui assinatura incontestável.
+- **Experiência proposta:** resumo de produto, plano, preço, encargos, renovação, condições de execução e cancelamento; acesso claro ao texto integral do contrato-mestre, anexo aplicável e pedido; checkbox **desmarcado por padrão**, vinculado exatamente à versão dos documentos/escopo e ação final de aceite inequívoca; confirmação imediata e cópia preservável para cliente no Portal/e-mail cadastrado conforme autorização.
+- **Comprovação:** vincular usuário Imagine Conta autenticado, CPF/CNPJ contratante, representação empresarial verificada, IDs do pedido/produto, data/hora com timezone e referência UTC, versão completa imutável dos termos e respectivos hashes, evidências de sessão/autenticação, versão do consentimento/aceite, trilha auditável, identificação de forma proporcional e minimização/retenção dos dados de evidência. Não registrar senhas, tokens ou segredos. Proteger contra edição retroativa e repetir aceites apenas quando necessário para mudança material ou novo contrato.
+- **Poderes:** para CNPJ, o fato de possuir login não comprova poderes para celebrar contrato; representante legal ou mandatário autorizado deverá ser confirmado pela política de DEC-CONT-004, ainda aberta. Para CPF, validar identidade e capacidade/representação legal quando aplicável.
+- **Regras legais a submeter a advogado:** Código Civil art. 104/107; MP 2.200-2/2001 art. 10, §2º (outros meios de comprovação admitidos/aceitos); Lei 14.063/2020 para classes de assinatura e limites de aplicação; CDC arts. 46/49 onde houver relação de consumo; Decreto 7.962/2013 art. 4º no e-commerce de consumo. Nem todo contrato ou documento admite exatamente a mesma forma sem formalidades específicas; exigir meio mais forte se necessário para riscos/formalidades.
+- **Aceites separados:** concordância contratual **não é consentimento genérico de marketing, uso de dados opcionais, despesas de terceiros, autorização de campanhas ou autorização de gasto**; manter controles próprios e verificáveis.
+- **Implementação:** apenas após design jurídico, controles de identidade, trilha de evidências, versionamento e testes de confirmação/cancelamento. Esta decisão não ativa serviço de assinatura eletrônica, faturamento, contrato vinculante nem coleta real.
+- **Próxima decisão:** regra para quem assina em nome de empresas CNPJ e como verificar representação.
+
 ## Próximos blocos de decisão (não aprovados)
 
 1. Representante autorizado, dados cadastrais e elegibilidade dos clientes.
