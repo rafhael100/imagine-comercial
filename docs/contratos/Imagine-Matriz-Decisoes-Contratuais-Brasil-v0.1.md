@@ -14,9 +14,12 @@
 
 ## DEC-CONT-002 — Quem pode contratar os produtos no Brasil
 
-- **Pergunta seguinte:** a Imagine contratará com **pessoas jurídicas (CNPJ, inclusive MEI)** apenas, ou também com **pessoas físicas (CPF)**?
-- **Estado:** PENDENTE DE DECISÃO.
-- **Consequência:** identidade e representação do cliente, mecanismos de aceite, adequação ao CDC quando aplicável, modelo de pedido e eventuais condições por produto.
+- **Decisão confirmada pelo titular:** a Imagine poderá celebrar contratos com **pessoas jurídicas (CNPJ, incluindo MEI)** e **pessoas físicas (CPF)**.
+- **Estado:** **CONFIRMADO EM CONVERSA**, 24/12/2026.
+- **Abrangência:** ofertas brasileiras, com identificação e condições contratuais adequadas à natureza de cada contratante.
+- **Implicações a tratar:** para pessoa física, identificação e aceite pelo titular ou representante legal válido quando aplicável; para pessoa jurídica, identificação da organização e comprovação da representação; análise caso a caso de normas de defesa do consumidor, proteção de dados, emissão fiscal, obrigações e direitos aplicáveis.
+- **Limites da decisão:** a possibilidade de contratar por CPF **não** afirma que todos os produtos estão disponíveis, implementados ou adequados a qualquer pessoa física. Não atribuir automaticamente isenções do CDC a contratações por CNPJ nem presumir sua incidência absoluta para todos os CPFs; a natureza da relação importa.
+- **Pendente para próxima decisão:** quem pode vincular juridicamente uma empresa (representante legal, procurador ou outro modelo), qual comprovação exigir e como validar autorização no Imagine Conta e Portal.
 
 ## Próximos blocos de decisão (não aprovados)
 
