@@ -1,0 +1,14 @@
+{
+  "version": "performance-2026-12-23",
+  "activation": 49000,
+  "percent": 20,
+  "plans": [
+    {"name":"Básico",   "floor":19000, "limits":[2,6,18,2,2], "purpose":"Concentre a verba em até duas ofertas e teste a resposta de cada público."},
+    {"name":"Ampliado", "floor":38000, "limits":[4,12,36,4,4], "purpose":"Mantenha as ofertas principais e abra espaço para novas promoções em paralelo."},
+    {"name":"Avançado", "floor":57000, "limits":[6,18,54,6,6], "purpose":"Organize várias linhas de produto e públicos com campanhas simultâneas."}
+  ],
+  "proposals": {
+    "art": {"name":"Artes", "options":[[4,34000],[6,49000],[8,64000]]},
+    "video": {"name":"Vídeos curtos", "options":[[2,48000],[4,92000],[6,132000]]}
+  }
+}
