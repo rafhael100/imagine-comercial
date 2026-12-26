@@ -1,0 +1,1119 @@
+{
+  "version": "crm-677-v06",
+  "plans": [
+    {
+      "name": "Básico",
+      "price": 69,
+      "users": 1,
+      "funis": 1,
+      "rules": 3,
+      "execs": 1000,
+      "gb": 1,
+      "benefits": [
+        "Leads, contatos e histórico",
+        "1 funil simples*",
+        "Veja quem ainda espera uma resposta*",
+        "Avisos internos para leads sem retorno*",
+        "1 GB de anexos",
+        "Agenda interna/manual",
+        "Origem dos leads rastreável*",
+        "Integrações Imagine elegíveis*"
+      ],
+      "about": "Organize o primeiro contato sem perder oportunidades.",
+      "footer": "Cortesia para Sites elegíveis"
+    },
+    {
+      "name": "Essencial",
+      "price": 149,
+      "users": 3,
+      "funis": 3,
+      "rules": 5,
+      "execs": 5000,
+      "gb": 5,
+      "benefits": [
+        "Equipe de até 3 usuários",
+        "3 funis comerciais*",
+        "Organize retornos no dia combinado*",
+        "Acompanhe retornos e próximos passos*",
+        "5 GB de anexos",
+        "Agenda pública opcional",
+        "Origem dos leads rastreável*",
+        "Integrações Imagine elegíveis*"
+      ],
+      "about": "Sua equipe acompanhando cada próximo passo.",
+      "footer": "Para equipes menores"
+    },
+    {
+      "name": "Profissional",
+      "price": 299,
+      "users": 8,
+      "funis": 10,
+      "rules": 20,
+      "execs": 20000,
+      "gb": 20,
+      "benefits": [
+        "Distribuição de oportunidades*",
+        "10 funis comerciais*",
+        "Acompanhe propostas em aberto*",
+        "Negociações acompanhadas por condições*",
+        "20 GB de anexos",
+        "Agenda pública: 3 profissionais*",
+        "Origem dos leads rastreável*",
+        "Integrações Imagine elegíveis*"
+      ],
+      "about": "Negociações avançando com rotinas inteligentes.",
+      "footer": "Mais valor para sua equipe"
+    },
+    {
+      "name": "Empresarial",
+      "price": 599,
+      "users": 20,
+      "funis": 30,
+      "rules": 50,
+      "execs": 60000,
+      "gb": 50,
+      "benefits": [
+        "Gestão avançada de equipes*",
+        "30 funis comerciais*",
+        "Padronize rotinas entre equipes*",
+        "Processos padronizados por equipe*",
+        "50 GB de anexos",
+        "Agenda pública: 10 profissionais*",
+        "Origem dos leads rastreável*",
+        "Integrações Imagine elegíveis*"
+      ],
+      "about": "Jornadas padronizadas para operações maiores.",
+      "footer": "Escala com controles gerenciais"
+    }
+  ],
+  "features": [
+    {
+      "key": "monthly",
+      "title": "Mensalidade por empresa",
+      "group": "0",
+      "values": [
+        "R$ 69",
+        "R$ 149",
+        "R$ 299",
+        "R$ 599"
+      ]
+    },
+    {
+      "key": "users",
+      "title": "Usuários com acesso ativo",
+      "group": "0",
+      "values": [
+        "1",
+        "3",
+        "8",
+        "20"
+      ]
+    },
+    {
+      "key": "contacts",
+      "title": "Leads e contatos cadastrados",
+      "group": "0",
+      "values": [
+        "✓ Incluído",
+        "✓ Incluído",
+        "✓ Incluído",
+        "✓ Incluído"
+      ]
+    },
+    {
+      "key": "attachments",
+      "title": "Armazenamento de anexos",
+      "group": "0",
+      "values": [
+        "1 GB",
+        "5 GB",
+        "20 GB",
+        "50 GB"
+      ]
+    },
+    {
+      "key": "trial",
+      "title": "Teste gratuito",
+      "group": "0",
+      "values": [
+        "14 dias*",
+        "14 dias*",
+        "14 dias*",
+        "14 dias*"
+      ]
+    },
+    {
+      "key": "leadmgmt",
+      "title": "Gestão de leads e contatos",
+      "group": "1",
+      "values": [
+        "✓ Incluído",
+        "✓ Incluído",
+        "✓ Incluído",
+        "✓ Incluído"
+      ]
+    },
+    {
+      "key": "history",
+      "title": "Histórico de interações e observações",
+      "group": "1",
+      "values": [
+        "✓ Incluído",
+        "✓ Incluído",
+        "✓ Incluído",
+        "✓ Incluído"
+      ]
+    },
+    {
+      "key": "dup",
+      "title": "Identificação de possíveis duplicados",
+      "group": "1",
+      "values": [
+        "✓ Incluído",
+        "✓ Incluído",
+        "✓ Incluído",
+        "✓ Incluído"
+      ]
+    },
+    {
+      "key": "search",
+      "title": "Pesquisa, filtros e segmentação",
+      "group": "1",
+      "values": [
+        "✓ Incluído",
+        "✓ Incluído",
+        "✓ Incluído",
+        "✓ Incluído"
+      ]
+    },
+    {
+      "key": "custom_fields",
+      "title": "Campos personalizados",
+      "group": "1",
+      "values": [
+        "Conforme matriz*",
+        "10 por módulo*",
+        "25 por módulo*",
+        "50 por módulo*"
+      ]
+    },
+    {
+      "key": "funnels",
+      "title": "Funis comerciais",
+      "group": "1",
+      "values": [
+        "1 simples*",
+        "3*",
+        "10*",
+        "30*"
+      ]
+    },
+    {
+      "key": "opportunities",
+      "title": "Oportunidades e etapas",
+      "group": "1",
+      "values": [
+        "✓ Incluído",
+        "✓ Incluído",
+        "✓ Incluído",
+        "✓ Incluído"
+      ]
+    },
+    {
+      "key": "pipeline",
+      "title": "Catálogo de produtos e serviços",
+      "group": "1",
+      "values": [
+        "Limitado*",
+        "Proposto*",
+        "Proposto*",
+        "Proposto*"
+      ]
+    },
+    {
+      "key": "quotes",
+      "title": "Propostas comerciais e PDF",
+      "group": "1",
+      "values": [
+        "—",
+        "Proposto*",
+        "Proposto*",
+        "Proposto*"
+      ]
+    },
+    {
+      "key": "approvals",
+      "title": "Aprovação de descontos e propostas",
+      "group": "1",
+      "values": [
+        "—",
+        "Sob revisão*",
+        "Proposto*",
+        "Proposto*"
+      ]
+    },
+    {
+      "key": "tasks",
+      "title": "Tarefas e follow-ups",
+      "group": "2",
+      "values": [
+        "Manual*",
+        "Compartilhadas*",
+        "Automatizadas*",
+        "Avançadas*"
+      ]
+    },
+    {
+      "key": "notes",
+      "title": "Notas internas e menções",
+      "group": "2",
+      "values": [
+        "Básico*",
+        "Proposto*",
+        "Proposto*",
+        "Proposto*"
+      ]
+    },
+    {
+      "key": "activities",
+      "title": "Registro de atividades comerciais",
+      "group": "2",
+      "values": [
+        "✓ Incluído",
+        "✓ Incluído",
+        "✓ Incluído",
+        "✓ Incluído"
+      ]
+    },
+    {
+      "key": "distribute",
+      "title": "Distribuição automática de leads",
+      "group": "2",
+      "values": [
+        "—",
+        "Sob revisão*",
+        "Proposto*",
+        "Proposto*"
+      ]
+    },
+    {
+      "key": "teams",
+      "title": "Equipes e permissões",
+      "group": "2",
+      "values": [
+        "1 pessoa",
+        "Equipe básica*",
+        "Papéis por time*",
+        "Gestão avançada*"
+      ]
+    },
+    {
+      "key": "targets",
+      "title": "Metas de vendas",
+      "group": "2",
+      "values": [
+        "—",
+        "Sob revisão*",
+        "Proposto*",
+        "Proposto*"
+      ]
+    },
+    {
+      "key": "scoring",
+      "title": "Pontuação de leads (scoring)",
+      "group": "2",
+      "values": [
+        "—",
+        "Sob revisão*",
+        "Proposto*",
+        "Proposto*"
+      ]
+    },
+    {
+      "key": "calendar_internal",
+      "title": "Agenda interna e compromissos",
+      "group": "3",
+      "values": [
+        "✓ Incluído",
+        "✓ Incluído",
+        "✓ Incluído",
+        "✓ Incluído"
+      ]
+    },
+    {
+      "key": "calendar_public",
+      "title": "Agenda pública de reservas",
+      "group": "3",
+      "values": [
+        "—",
+        "Opcional R$ 79*",
+        "Até 3 profissionais*",
+        "Até 10 profissionais*"
+      ]
+    },
+    {
+      "key": "appointments",
+      "title": "Agendamentos mensais",
+      "group": "3",
+      "values": [
+        "Sem teto comercial",
+        "Sem teto comercial",
+        "Sem teto comercial",
+        "Sem teto comercial"
+      ]
+    },
+    {
+      "key": "automation_rules",
+      "title": "Jornadas em operação (ativas)",
+      "group": "3",
+      "values": [
+        "3 modelos prontos*",
+        "5 jornadas*",
+        "20 jornadas*",
+        "50 jornadas*"
+      ]
+    },
+    {
+      "key": "automation_runs",
+      "title": "Capacidade mensal das jornadas",
+      "group": "3",
+      "values": [
+        "1.000*",
+        "5.000*",
+        "20.000*",
+        "60.000*"
+      ]
+    },
+    {
+      "key": "automation_editor",
+      "title": "Personalização das jornadas",
+      "group": "3",
+      "values": [
+        "Modelos prontos*",
+        "Simples*",
+        "Condições e ramificações*",
+        "Governança e escala*"
+      ]
+    },
+    {
+      "key": "reminders",
+      "title": "Avisos e lembretes internos",
+      "group": "3",
+      "values": [
+        "Modelos guiados*",
+        "Regras simples*",
+        "Fluxos condicionais*",
+        "Políticas por equipe*"
+      ]
+    },
+    {
+      "key": "source",
+      "title": "Identificação da origem do lead",
+      "group": "4",
+      "values": [
+        "Dados captados*",
+        "Dados captados*",
+        "Dados captados*",
+        "Dados captados*"
+      ]
+    },
+    {
+      "key": "utm",
+      "title": "Parâmetros UTM e página de entrada",
+      "group": "4",
+      "values": [
+        "Quando enviados*",
+        "Quando enviados*",
+        "Quando enviados*",
+        "Quando enviados*"
+      ]
+    },
+    {
+      "key": "googleorganic",
+      "title": "Leads de busca orgânica",
+      "group": "4",
+      "values": [
+        "Captura rastreável*",
+        "Captura rastreável*",
+        "Captura rastreável*",
+        "Captura rastreável*"
+      ]
+    },
+    {
+      "key": "googleads",
+      "title": "Leads de campanhas Google Ads",
+      "group": "4",
+      "values": [
+        "Quando integrado*",
+        "Quando integrado*",
+        "Quando integrado*",
+        "Quando integrado*"
+      ]
+    },
+    {
+      "key": "metads",
+      "title": "Leads de campanhas Meta Ads",
+      "group": "4",
+      "values": [
+        "Quando integrado*",
+        "Quando integrado*",
+        "Quando integrado*",
+        "Quando integrado*"
+      ]
+    },
+    {
+      "key": "socialorganic",
+      "title": "Facebook/Instagram orgânico",
+      "group": "4",
+      "values": [
+        "Quando rastreável*",
+        "Quando rastreável*",
+        "Quando rastreável*",
+        "Quando rastreável*"
+      ]
+    },
+    {
+      "key": "firstlast",
+      "title": "Histórico de atribuição de campanhas",
+      "group": "4",
+      "values": [
+        "A avaliar*",
+        "A avaliar*",
+        "Proposto*",
+        "Proposto*"
+      ]
+    },
+    {
+      "key": "sourceReports",
+      "title": "Relatórios por origem e campanha",
+      "group": "4",
+      "values": [
+        "—",
+        "Visão simples*",
+        "Proposto*",
+        "Proposto*"
+      ]
+    },
+    {
+      "key": "dashboard",
+      "title": "Indicadores e dashboards",
+      "group": "4",
+      "values": [
+        "Visão básica*",
+        "Visão da equipe*",
+        "Indicadores avançados*",
+        "Consolidação gerencial*"
+      ]
+    },
+    {
+      "key": "imagineSites",
+      "title": "Imagine Sites e formulários",
+      "group": "5",
+      "values": [
+        "Conexão elegível*",
+        "Conexão elegível*",
+        "Conexão elegível*",
+        "Conexão elegível*"
+      ]
+    },
+    {
+      "key": "whatsapp",
+      "title": "Integração Imagine WhatsApp",
+      "group": "5",
+      "values": [
+        "Contrato à parte*",
+        "Contrato à parte*",
+        "Contrato à parte*",
+        "Contrato à parte*"
+      ]
+    },
+    {
+      "key": "imagineAgent",
+      "title": "Imagine Agentes de IA",
+      "group": "5",
+      "values": [
+        "Licença separada*",
+        "Licença separada*",
+        "Licença separada*",
+        "Licença separada*"
+      ]
+    },
+    {
+      "key": "agentSDR",
+      "title": "Agente SDR qualificando leads",
+      "group": "5",
+      "values": [
+        "A verificar*",
+        "Com agente contratado*",
+        "Com agente contratado*",
+        "Com agente contratado*"
+      ]
+    },
+    {
+      "key": "agentSales",
+      "title": "Agente Comercial e apoio a propostas",
+      "group": "5",
+      "values": [
+        "A verificar*",
+        "Com agente contratado*",
+        "Com agente contratado*",
+        "Com agente contratado*"
+      ]
+    },
+    {
+      "key": "agentMemory",
+      "title": "Memória empresarial dos agentes",
+      "group": "5",
+      "values": [
+        "A verificar*",
+        "Com agente contratado*",
+        "Com agente contratado*",
+        "Com agente contratado*"
+      ]
+    },
+    {
+      "key": "performance",
+      "title": "Imagine Performance / campanhas",
+      "group": "5",
+      "values": [
+        "Conexão futura*",
+        "Conexão futura*",
+        "Conexão futura*",
+        "Conexão futura*"
+      ]
+    },
+    {
+      "key": "webhook",
+      "title": "API e webhooks externos",
+      "group": "5",
+      "values": [
+        "Não incluída",
+        "Sob revisão*",
+        "Sob homologação*",
+        "Sob homologação*"
+      ]
+    },
+    {
+      "key": "connector",
+      "title": "Conectores externos prontos",
+      "group": "5",
+      "values": [
+        "Conforme elegibilidade*",
+        "Opcional*",
+        "Opcional*",
+        "Opcional*"
+      ]
+    },
+    {
+      "key": "security",
+      "title": "Acesso seguro e perfis",
+      "group": "6",
+      "values": [
+        "Imagine Conta*",
+        "Imagine Conta*",
+        "Imagine Conta*",
+        "Imagine Conta*"
+      ]
+    },
+    {
+      "key": "portability",
+      "title": "Importação e exportação",
+      "group": "6",
+      "values": [
+        "✓ Incluídas",
+        "✓ Incluídas",
+        "✓ Incluídas",
+        "✓ Incluídas"
+      ]
+    },
+    {
+      "key": "backup",
+      "title": "Backup e portabilidade essencial",
+      "group": "6",
+      "values": [
+        "✓ Prevista",
+        "✓ Prevista",
+        "✓ Prevista",
+        "✓ Prevista"
+      ]
+    },
+    {
+      "key": "faísca",
+      "title": "Orientação pelo Faísca",
+      "group": "6",
+      "values": [
+        "✓ Incluída",
+        "✓ Incluída",
+        "✓ Incluída",
+        "✓ Incluída"
+      ]
+    }
+  ],
+  "details": {
+    "monthly": {
+      "title": "Mensalidade por empresa",
+      "description": "Preço mensal do CRM por organização, com usuários incluídos. Não se trata de cobrança por pessoa ativa.",
+      "example": "Empresa contrata Profissional por R$ 299/mês e utiliza até oito usuários.",
+      "note": "Tabela comercial em proposta; não publicada em contratos."
+    },
+    "users": {
+      "title": "Usuários com acesso ativo",
+      "description": "Quantidade de pessoas que podem acessar o CRM com credenciais próprias, incluindo administrador. Um agente de IA não precisa ser um usuário humano.",
+      "example": "Equipe de oito vendedores utiliza as oito vagas do Profissional.",
+      "note": "Usuário adicional proposto em R$ 29/mês, Essencial+."
+    },
+    "contacts": {
+      "title": "Leads e contatos cadastrados",
+      "description": "Cadastro e consulta de pessoas, empresas e leads. Não há teto comercial rígido por quantidade de registros, respeitando limites técnicos e uso legítimo.",
+      "example": "Cadastra 20.000 contatos sem comprar pacote de contatos.",
+      "note": "Franquia de anexos não é franquia de contatos."
+    },
+    "attachments": {
+      "title": "Armazenamento de anexos",
+      "description": "Espaço usado para arquivos e anexos; informações estruturadas do CRM ficam fora dessa franquia.",
+      "example": "Envie propostas e documentos vinculados aos registros do CRM.",
+      "note": "Referência documentada: limite global de 5 MB por arquivo; adicionais de espaço opcionais."
+    },
+    "trial": {
+      "title": "Teste gratuito",
+      "description": "O planejamento prevê teste de 14 dias sem cartão de crédito com limites próprios. Não equivale à liberação de todos os direitos do plano pago.",
+      "example": "Testar a organização do funil antes de contratar.",
+      "note": "Regra sujeita a cadastro e homologação."
+    },
+    "leadmgmt": {
+      "title": "Gestão de leads e contatos",
+      "description": "Cadastros, status, pesquisa, filtros e relacionamento com pessoas e empresas, com histórico e permissões.",
+      "example": "Encontrar um interessado por nome, número de telefone ou empresa.",
+      "note": "Os direitos específicos dependem de plano, disponibilidade e homologação aplicável."
+    },
+    "history": {
+      "title": "Histórico de interações e observações",
+      "description": "Linha do tempo com registros e notas internas autorizadas, evitando perda de contexto durante a negociação.",
+      "example": "Vendedor revisa o último contato e a necessidade já relatada pelo interessado.",
+      "note": "Os direitos específicos dependem de plano, disponibilidade e homologação aplicável."
+    },
+    "dup": {
+      "title": "Identificação de possíveis duplicados",
+      "description": "Aponta contatos possivelmente repetidos para revisão; não apaga nem mescla registros automaticamente.",
+      "example": "Dois formulários chegam com o mesmo telefone e o usuário avalia se pertencem à mesma pessoa.",
+      "note": "Mesclagem exige confirmação e preservação de histórico."
+    },
+    "search": {
+      "title": "Pesquisa, filtros e segmentação",
+      "description": "Pesquisa por dados disponíveis e filtragem de contatos, oportunidades e responsáveis, respeitando o plano.",
+      "example": "Filtrar oportunidades sem movimentação no mês.",
+      "note": "Os direitos específicos dependem de plano, disponibilidade e homologação aplicável."
+    },
+    "custom_fields": {
+      "title": "Campos personalizados",
+      "description": "Crie campos específicos para o negócio em leads, contatos e oportunidades quando disponíveis no plano.",
+      "example": "Imobiliária inclui tipo de imóvel, bairro e orçamento desejado.",
+      "note": "Básico ainda sem quantidade homologada; pagos documentados por módulo."
+    },
+    "funnels": {
+      "title": "Funis comerciais",
+      "description": "Estruturas de etapas que permitem acompanhar a evolução das negociações.",
+      "example": "Uma empresa separa funis de vendas e renovações.",
+      "note": "Quantidades da revisão comercial ainda pendentes de homologação."
+    },
+    "opportunities": {
+      "title": "Oportunidades e etapas",
+      "description": "Vincule negócios a responsáveis, fases e resultados, de acordo com o recurso homologado.",
+      "example": "Negociação passa de contato inicial para proposta enviada.",
+      "note": "Operações com propostas avançadas variam por plano."
+    },
+    "pipeline": {
+      "title": "Catálogo de produtos e serviços",
+      "description": "Organiza itens comerciais para compor oportunidades e propostas conforme a versão implementada.",
+      "example": "Apresentar ao vendedor a lista de produtos homologados.",
+      "note": "Composição funcional por plano depende de revisão."
+    },
+    "quotes": {
+      "title": "Propostas comerciais e PDF",
+      "description": "Permite preparar propostas a partir da oportunidade, usando modelo, preço e autorização oficial.",
+      "example": "Gera proposta numerada para aprovação e download em PDF.",
+      "note": "Direitos por plano e envio condicionados à homologação."
+    },
+    "approvals": {
+      "title": "Aprovação de descontos e propostas",
+      "description": "Quando o valor ou desconto exigir aprovação, o sistema bloqueia o envio até obter confirmação de alguém autorizado.",
+      "example": "Desconto excepcional fica pendente do gerente.",
+      "note": "Não concede autonomia financeira ao agente de IA."
+    },
+    "tasks": {
+      "title": "Tarefas e follow-ups",
+      "description": "Controle de atividades, responsáveis, prioridades e prazos para acompanhar o cliente.",
+      "example": "Criar retorno para o vendedor ligar ao cliente amanhã.",
+      "note": "Progressão das tarefas sujeita à matriz funcional."
+    },
+    "notes": {
+      "title": "Notas internas e menções",
+      "description": "Registra comentários internos e pode marcar colegas sem que a nota seja enviada automaticamente ao cliente.",
+      "example": "Equipe anota a pendência de documentação do cliente.",
+      "note": "Os direitos específicos dependem de plano, disponibilidade e homologação aplicável."
+    },
+    "activities": {
+      "title": "Registro de atividades comerciais",
+      "description": "Histórico autorizado de chamadas, mensagens, visitas e reuniões vinculadas a um lead.",
+      "example": "Registrar que uma visita foi realizada às 16h.",
+      "note": "Os direitos específicos dependem de plano, disponibilidade e homologação aplicável."
+    },
+    "distribute": {
+      "title": "Distribuição automática de leads",
+      "description": "Encaminhamento de novos leads por regras, responsável, carga da equipe ou origem, quando homologado.",
+      "example": "Novos leads da campanha X vão para uma equipe definida.",
+      "note": "Depende do canal, do funil e da autorização; não representa distribuição automática do WhatsApp."
+    },
+    "teams": {
+      "title": "Equipes e permissões",
+      "description": "Organize visibilidade e permissões por pessoa e equipe. O controle efetivo precisa ser aplicado no servidor.",
+      "example": "Vendedor visualiza suas negociações e gerente acompanha a equipe autorizada.",
+      "note": "Os direitos específicos dependem de plano, disponibilidade e homologação aplicável."
+    },
+    "targets": {
+      "title": "Metas de vendas",
+      "description": "Metas por vendedor, equipe ou empresa e evolução de resultados.",
+      "example": "Acompanhar evolução da meta de contratos fechados.",
+      "note": "Os direitos específicos dependem de plano, disponibilidade e homologação aplicável."
+    },
+    "scoring": {
+      "title": "Pontuação de leads (scoring)",
+      "description": "Classificação dos leads com base em critérios configurados e evidências registradas. Não exige IA generativa por padrão.",
+      "example": "Priorizar lead com perfil aderente e interesse mais urgente.",
+      "note": "Pesos e regras precisam ser definidos e testados."
+    },
+    "calendar_internal": {
+      "title": "Agenda interna e compromissos",
+      "description": "Registro de compromissos, profissionais e disponibilidade conforme regras de agenda.",
+      "example": "Agendar retorno para segunda-feira às 10h.",
+      "note": "Os direitos específicos dependem de plano, disponibilidade e homologação aplicável."
+    },
+    "calendar_public": {
+      "title": "Agenda pública de reservas",
+      "description": "Página pública para o cliente selecionar um horário disponível quando o módulo e plano estiverem habilitados.",
+      "example": "Cliente agenda reunião sem ligar para a empresa.",
+      "note": "No Essencial, proposta de adicional R$ 79/mês; nos planos maiores, capacidades propostas."
+    },
+    "appointments": {
+      "title": "Agendamentos mensais",
+      "description": "Agendamentos não são cobrados por reserva; o uso está sujeito às regras técnicas de capacidade e prevenção de abuso.",
+      "example": "Equipe agenda reuniões ao longo do mês sem comprar blocos por agendamento.",
+      "note": "Elegibilidade da agenda pública depende do plano."
+    },
+    "automation_rules": {
+      "title": "Jornadas em operação (ativas)",
+      "description": "Quantidade de jornadas de acompanhamento comercial habilitadas simultaneamente. Uma jornada pode cuidar de muitos eventos ao longo do mês.",
+      "example": "A jornada avisa a equipe quando um lead permanece sem atendimento efetivo.",
+      "note": "Em estudo — 3, 5, 20 ou 50 jornadas ativas. Rascunhos e avisos obrigatórios ficam fora dessa contagem. O Básico prevê apenas modelos internos."
+    },
+    "automation_runs": {
+      "title": "Capacidade mensal das jornadas",
+      "description": "É um limite técnico de quantas vezes as jornadas processam eventos comerciais no mês; não representa quantidade de contatos, leads, mensagens ou vendas.",
+      "example": "Uma jornada de aviso pode ser acionada várias vezes por leads e mudanças distintas ao longo do ciclo.",
+      "note": "Proposta por ciclo mensal, do Básico ao Empresarial — 1.000, 5.000, 20.000 ou 60.000 acionamentos lógicos. Uma retentativa do mesmo evento não consome outra unidade. Não mede leads nem vendas."
+    },
+    "automation_editor": {
+      "title": "Personalização das jornadas",
+      "description": "Permite ajustar as condições e o comportamento das jornadas, como responsáveis, prazos e próximos passos. O nível de personalização depende do plano.",
+      "example": "Após uma proposta, criar tarefa de follow-up se o negócio continuar aberto.",
+      "note": "Os direitos específicos dependem de plano, disponibilidade e homologação aplicável."
+    },
+    "reminders": {
+      "title": "Avisos e lembretes internos",
+      "description": "Notificações internas de oportunidades e tarefas dentro das permissões do plano.",
+      "example": "Avisar o vendedor sobre um lead sem interação há 24h.",
+      "note": "Avisos operacionais obrigatórios não devem consumir franquia comercial."
+    },
+    "source": {
+      "title": "Identificação da origem do lead",
+      "description": "Atribui ao lead os metadados realmente captados: site, página, formulário, origem e canal, sem inventar informações ausentes.",
+      "example": "Formulário registra que o visitante veio do Google orgânico.",
+      "note": "Requer rastreamento ou integração que forneça os dados; não garante histórico completo."
+    },
+    "utm": {
+      "title": "Parâmetros UTM e página de entrada",
+      "description": "Armazena parâmetros de campanha disponíveis, como utm_source, utm_medium, utm_campaign, utm_content e utm_term, de forma segura e autorizada.",
+      "example": "utm_source=google e utm_medium=cpc indicam mídia paga quando fornecidos.",
+      "note": "UTM ausente não pode ser inferida com certeza."
+    },
+    "googleorganic": {
+      "title": "Leads de busca orgânica",
+      "description": "Pode identificar busca orgânica por metadados confiáveis, referenciador ou parâmetros quando disponíveis.",
+      "example": "Busca Google abre formulário e o registro preserva a origem.",
+      "note": "Não garante identificação de palavra-chave da busca orgânica."
+    },
+    "googleads": {
+      "title": "Leads de campanhas Google Ads",
+      "description": "Permite registrar campanha/anúncio quando recebido por UTM, formulário ou integração homologada.",
+      "example": "Um lead é associado à campanha de pesquisa X conforme metadados captados.",
+      "note": "Não presume importação automática de custo ou dados de anúncios."
+    },
+    "metads": {
+      "title": "Leads de campanhas Meta Ads",
+      "description": "Permite identificar origem e campanha Meta quando metadados ou integração autorizada estiverem disponíveis.",
+      "example": "Formulário ou link rastreável identifica uma campanha do Instagram Ads.",
+      "note": "A campanha não é deduzida só porque o lead chegou pelo WhatsApp."
+    },
+    "socialorganic": {
+      "title": "Facebook/Instagram orgânico",
+      "description": "Preserva origem das redes sociais quando houver referência ou parâmetro identificável.",
+      "example": "Link de bio do Instagram com UTMs gera lead com origem registrada.",
+      "note": "Os direitos específicos dependem de plano, disponibilidade e homologação aplicável."
+    },
+    "firstlast": {
+      "title": "Histórico de atribuição de campanhas",
+      "description": "Evolução para acompanhar primeira origem e contatos posteriores quando o rastreamento permite associar a jornada de forma lícita.",
+      "example": "Lead inicialmente orgânico retorna por anúncio pago e ambas as interações são identificadas.",
+      "note": "Não é promessa de rastreamento completo entre dispositivos."
+    },
+    "sourceReports": {
+      "title": "Relatórios por origem e campanha",
+      "description": "Cruza origem captada com estágio de funil e resultado comercial para ajudar a comparar canais.",
+      "example": "Comparar oportunidades e contratos associados ao Google orgânico e Meta Ads.",
+      "note": "Métricas de custo/ROAS exigem dados externos e regras de atribuição específicas."
+    },
+    "dashboard": {
+      "title": "Indicadores e dashboards",
+      "description": "Informações por etapa comercial, resultados, negócios ganhos/perdidos e desempenho permitido ao usuário.",
+      "example": "Gestor acompanha taxa de conversão e motivos de perda.",
+      "note": "Composição visual por plano depende de homologação."
+    },
+    "imagineSites": {
+      "title": "Imagine Sites e formulários",
+      "description": "Formulários dos sites Imagine podem entregar leads na organização CRM vinculada, com origem disponível e controle de duplicidade.",
+      "example": "Um formulário no site Imagine cria oportunidade no CRM após confirmação.",
+      "note": "Sem taxa de conexão nativa; contrato do site e autorização devem ser válidos."
+    },
+    "whatsapp": {
+      "title": "Integração Imagine WhatsApp",
+      "description": "Vincula contexto comercial e atendimentos quando Imagine WhatsApp estiver contratado e a conexão for homologada.",
+      "example": "Atendente abre lead no CRM a partir da conversa permitida.",
+      "note": "A assinatura, as tarifas Meta e limites do canal não estão no CRM."
+    },
+    "imagineAgent": {
+      "title": "Imagine Agentes de IA",
+      "description": "Agentes profissionais SDR, Vendas e Atendimento contratados no Imagine Agentes de IA podem trabalhar com dados autorizados do CRM.",
+      "example": "SDR qualifica lead e registra resumo após confirmação do CRM.",
+      "note": "A conexão nativa não gera segunda licença; disponibilidade exige direitos e integração."
+    },
+    "agentSDR": {
+      "title": "Agente SDR qualificando leads",
+      "description": "Habilidade do Imagine Agentes de IA para qualificar oportunidades com perguntas e critérios empresariais.",
+      "example": "Pergunta orçamento e necessidade antes de encaminhar ao vendedor.",
+      "note": "Não incluído na mensalidade do CRM; canal e execução próprios."
+    },
+    "agentSales": {
+      "title": "Agente Comercial e apoio a propostas",
+      "description": "Agente comercial pode consultar catálogo permitido, preparar rascunhos e ajudar no follow-up quando contratos e integrações autorizam.",
+      "example": "Prepara resumo de proposta para revisão do vendedor.",
+      "note": "Não concede desconto nem conclui venda sem autorização oficial."
+    },
+    "agentMemory": {
+      "title": "Memória empresarial dos agentes",
+      "description": "Conhecimento compartilhado dentro da empresa e entre agentes autorizados; aprendizado de regras oficiais exige revisão e aprovação.",
+      "example": "Agente reutiliza FAQ aprovada para responder dúvida repetida.",
+      "note": "Recurso do Imagine Agentes de IA, sujeito a homologação e escopo de privacidade."
+    },
+    "performance": {
+      "title": "Imagine Performance / campanhas",
+      "description": "Evolução para conectar campanha e captação ao funil CRM, conforme ativos autorizados e metadados fornecidos.",
+      "example": "Relatório comercial liga lead à campanha quando a integração oferece identificadores.",
+      "note": "Não prometer sincronização Meta/Google Ads já operacional."
+    },
+    "webhook": {
+      "title": "API e webhooks externos",
+      "description": "Conexões contratadas ou homologadas com outros sistemas por API/webhook, sem acesso irrestrito ao banco do CRM.",
+      "example": "ERP envia lead e recebe atualização de status via API autorizada.",
+      "note": "API pública, permissões e limites por plano ainda precisam de decisão."
+    },
+    "connector": {
+      "title": "Conectores externos prontos",
+      "description": "Conectores mantidos pela Imagine para sistemas terceiros com escopo de dados e sincronização definidos.",
+      "example": "Conexão com sistema de formulários externo.",
+      "note": "Preço proposto R$ 99/mês por conector homologado, além de custos do terceiro."
+    },
+    "security": {
+      "title": "Acesso seguro e perfis",
+      "description": "Autenticação unificada, perfis e proteção de acesso com controles efetivos no backend, quando a integração de identidade estiver habilitada.",
+      "example": "O administrador gerencia quem pode visualizar relatórios.",
+      "note": "Implantação e migração do SSO precisam de homologação."
+    },
+    "portability": {
+      "title": "Importação e exportação",
+      "description": "Portabilidade essencial autoatendida em formatos compatíveis e sem taxa de serviço, respeitando direitos de acesso.",
+      "example": "Importe contatos de planilha e exporte dados autorizados.",
+      "note": "Mesclagens destrutivas requerem confirmação específica."
+    },
+    "backup": {
+      "title": "Backup e portabilidade essencial",
+      "description": "Plano de backup, recuperação e exportações compatíveis com procedimentos homologados, sem taxa por operação essencial permitida.",
+      "example": "Restauração de dados autorizados após verificação.",
+      "note": "A execução operacional de backup/restauração depende de capacidade e segurança homologadas."
+    },
+    "faísca": {
+      "title": "Orientação pelo Faísca",
+      "description": "Assistência à navegação, configuração e dúvidas sobre o uso do CRM; não substitui contratação de agente comercial para operar leads.",
+      "example": "Faísca orienta o cadastro da equipe e a primeira importação.",
+      "note": "Os direitos específicos dependem de plano, disponibilidade e homologação aplicável."
+    }
+  },
+  "origins": {
+    "googleOrganic": {
+      "channel": "Google orgânico",
+      "medium": "google / organic",
+      "campaign": "Não informada",
+      "evidence": "Referenciador ou UTM disponível",
+      "note": "A palavra-chave da busca orgânica geralmente não é identificável diretamente no lead."
+    },
+    "googleAds": {
+      "channel": "Google Ads",
+      "medium": "google / cpc",
+      "campaign": "imoveis-fortaleza",
+      "evidence": "UTMs enviadas no formulário",
+      "note": "Campanha demonstrativa. O nome exato exige parâmetros ou integração autorizada; não é inferido apenas pela visita."
+    },
+    "metaAds": {
+      "channel": "Meta Ads",
+      "medium": "facebook / paid_social",
+      "campaign": "captacao-apartamentos",
+      "evidence": "UTMs ou formulário integrado",
+      "note": "Campanha e anúncio só são identificados se os metadados forem realmente recebidos."
+    },
+    "instagram": {
+      "channel": "Instagram orgânico",
+      "medium": "instagram / social",
+      "campaign": "Não informada",
+      "evidence": "Link da bio com UTM",
+      "note": "Um acesso sem parâmetros ou referência suficiente pode ficar com origem não identificada."
+    },
+    "unknown": {
+      "channel": "Origem não identificada",
+      "medium": "Não disponível",
+      "campaign": "Não disponível",
+      "evidence": "Nenhum metadado confiável",
+      "note": "Sem rastreamento não devemos inventar o canal ou a campanha de aquisição."
+    }
+  },
+  "cases": [
+    {
+      "title": "Nenhum lead esquecido",
+      "subtitle": "Uma oportunidade chega. O próximo passo não pode ficar invisível.",
+      "channel": "CRM · Aviso interno",
+      "before": [
+        "O formulário recebe um interessado.",
+        "Alguém precisa conferir a lista de novos leads.",
+        "O prazo passa e ninguém percebe que ainda não houve contato."
+      ],
+      "after": [
+        "Lead criado e confirmado no CRM, com origem disponível.",
+        "O prazo para atendimento efetivo é monitorado.",
+        "Se o prazo vencer, um aviso interno chega ao responsável."
+      ],
+      "benefit": "Visibilidade sobre oportunidades ainda sem primeiro atendimento, com menos necessidade de conferir listas manualmente.",
+      "require": "Modelo de aviso interno previsto no Básico; tarefas automáticas e canais externos dependem de elegibilidade e homologação.",
+      "id": "lead",
+      "version": 1,
+      "permission": "Consultar leads e receber avisos internos. Sites é opcional."
+    },
+    {
+      "title": "Retorno no momento certo",
+      "subtitle": "Toda negociação merece um próximo passo definido.",
+      "channel": "CRM · Tarefa e aviso",
+      "before": [
+        "Vendedor faz contato e promete retornar.",
+        "Anota a data fora do CRM ou tenta lembrar depois.",
+        "O prazo fica disperso entre conversas e planilhas."
+      ],
+      "after": [
+        "Oportunidade entra em uma etapa de acompanhamento.",
+        "O CRM cria ou sugere uma tarefa autorizada com responsável e prazo.",
+        "Avisos internos exibem o que precisa ser feito."
+      ],
+      "benefit": "Rotina de acompanhamento mais organizada, com responsáveis, tarefas e prazos visíveis.",
+      "require": "Tarefas e editor de regras conforme plano; criação automática deve ser homologada, não está incluída no Básico por presunção.",
+      "id": "return",
+      "version": 1,
+      "permission": "Consultar oportunidades e criar tarefas. WhatsApp é opcional."
+    },
+    {
+      "title": "Cada lead com seu responsável",
+      "subtitle": "O lead certo vai para a equipe certa, por regra.",
+      "channel": "CRM · Equipes",
+      "before": [
+        "Todos os leads chegam à mesma caixa.",
+        "O gestor confere origem e perfil manualmente.",
+        "A equipe demora a descobrir quem atende cada oportunidade."
+      ],
+      "after": [
+        "O CRM registra origem e dados de captação quando disponíveis.",
+        "Uma regra elegível identifica equipe e responsável.",
+        "O CRM registra a atribuição confirmada e apresenta o próximo passo."
+      ],
+      "benefit": "Menos triagem administrativa e mais clareza sobre a responsabilidade por cada oportunidade.",
+      "require": "Distribuição por regras proposta para níveis avançados; origem e permissões devem ser verificadas. Sem contatos automáticos por WhatsApp incluídos.",
+      "id": "assign",
+      "version": 1,
+      "permission": "Gerir a fila e atribuir oportunidades apenas à equipe autorizada."
+    },
+    {
+      "title": "Proposta em acompanhamento",
+      "subtitle": "Negociações precisam ser acompanhadas, não esquecidas.",
+      "channel": "CRM · Funil comercial",
+      "before": [
+        "Vendedor envia uma proposta.",
+        "Anota o prazo em outro lugar.",
+        "A negociação permanece sem ação de acompanhamento."
+      ],
+      "after": [
+        "Proposta efetivamente enviada é registrada no CRM.",
+        "Um prazo autorizado é monitorado com base no status oficial.",
+        "O responsável recebe um aviso ou tarefa de acompanhamento."
+      ],
+      "benefit": "Negociações pendentes ficam visíveis para o time, com acompanhamento organizado.",
+      "require": "Depende do módulo de propostas e do editor de automações elegíveis. Mensagens externas exigem canal contratado, permissões e consentimento.",
+      "id": "proposal",
+      "version": 1,
+      "permission": "Ver propostas e criar lembretes no CRM."
+    },
+    {
+      "title": "Agenda sem esquecimentos",
+      "subtitle": "Compromissos também fazem parte do relacionamento.",
+      "channel": "CRM · Agenda interna",
+      "before": [
+        "Agendamento é realizado.",
+        "A equipe confere horários manualmente.",
+        "Prazos de lembrete ficam espalhados."
+      ],
+      "after": [
+        "Agendamento é confirmado pelo módulo da agenda.",
+        "O calendário mantém compromisso e responsabilidade vinculados.",
+        "Avisos internos obrigatórios podem orientar a equipe antes do horário."
+      ],
+      "benefit": "Agenda mais organizada e registros acessíveis sem depender de lembretes informais.",
+      "require": "Avisos operacionais essenciais da agenda não consomem slots comerciais. Mensagens ao cliente exigem serviço externo elegível.",
+      "id": "agenda",
+      "version": 1,
+      "permission": "Consultar a agenda. O envio externo depende de canal e consentimento."
+    },
+    {
+      "title": "SDR de IA conectado à oportunidade",
+      "subtitle": "Uma equipe digital pode apoiar a qualificação quando contratada.",
+      "channel": "CRM + Agentes de IA · Opcional",
+      "before": [
+        "Vendedor recebe lead com poucas informações.",
+        "Precisa repetir perguntas básicas antes da negociação.",
+        "O histórico é reconstruído manualmente."
+      ],
+      "after": [
+        "Lead confirmado é encaminhado ao SDR de IA autorizado.",
+        "O agente qualifica pelo canal permitido, conforme seu escopo.",
+        "O resultado validado retorna ao CRM para o vendedor."
+      ],
+      "benefit": "Leads mais contextualizados para a equipe humana, sem exigir que ela refaça todo o levantamento inicial.",
+      "require": "Exige Imagine Agentes de IA contratado, conta do provedor, orçamento e canal autorizado; ligações e mensagens são produtos separados.",
+      "id": "sdr",
+      "version": 1,
+      "permission": "Agente contratado, saldo e escopo de leitura. O CRM valida cada ação solicitada."
+    }
+  ]
+}
