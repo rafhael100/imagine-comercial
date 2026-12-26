@@ -1,0 +1,192 @@
+{
+  "version": "whatsapp-837-v019",
+  "implementation": 79000,
+  "plans": [
+    {
+      "id": "essencial",
+      "name": "Essencial",
+      "fee": 49900,
+      "tag": "Organize seu atendimento",
+      "lead": "Para começar com tudo no lugar.",
+      "people": 500,
+      "contacts": 5000,
+      "users": 3,
+      "teams": 2,
+      "flows": 3,
+      "answers": 100,
+      "runs": 1000,
+      "campaigns": 1
+    },
+    {
+      "id": "profissional",
+      "name": "Profissional",
+      "fee": 99900,
+      "tag": "Equipes em crescimento",
+      "lead": "Para distribuir e acompanhar conversas.",
+      "people": 2000,
+      "contacts": 20000,
+      "users": 8,
+      "teams": 5,
+      "flows": 15,
+      "answers": 500,
+      "runs": 5000,
+      "campaigns": 3
+    },
+    {
+      "id": "escala",
+      "name": "Escala",
+      "fee": 149000,
+      "tag": "Operações maiores",
+      "lead": "Para atender mais pessoas em várias equipes.",
+      "people": 7500,
+      "contacts": 100000,
+      "users": 20,
+      "teams": 10,
+      "flows": 50,
+      "answers": 2000,
+      "runs": 20000,
+      "campaigns": 10
+    }
+  ],
+  "extras": [
+    {
+      "id": "voice",
+      "name": "Operador de Voz com IA",
+      "price": 59000,
+      "unit": "/mês",
+      "lead": "A IA atende chamadas recebidas no WhatsApp.",
+      "detail": "Depende de elegibilidade e homologação. A proposta prevê 100 minutos, com excedente de R$ 2,50/min mediante aceite. Ativação sob avaliação. O mesmo diálogo de voz não exige outra licença. Não inclui telefonia convencional."
+    },
+    {
+      "id": "calls",
+      "name": "Ligações com colaboradores",
+      "price": 19000,
+      "unit": "/mês por número",
+      "lead": "Sua equipe fala com o cliente pelo WhatsApp.",
+      "detail": "Cada número habilitado exige uma linha contratada. A proposta de 500 minutos por número e R$ 0,29 por minuto extra depende de validação e aceite. É independente da voz com IA."
+    },
+    {
+      "id": "transcript",
+      "name": "Transcrição de áudios",
+      "price": 8900,
+      "unit": "/mês",
+      "lead": "Leia as mensagens de áudio recebidas no chat.",
+      "detail": "A proposta prevê 100 minutos e R$ 0,59 por minuto extra mediante aceite. Não atende chamadas."
+    },
+    {
+      "id": "number",
+      "name": "Número adicional",
+      "price": 29000,
+      "unit": "/mês por número",
+      "lead": "Use outro número em qualquer plano.",
+      "detail": "Cada plano já inclui um número. Adicionar outro não multiplica usuários, pessoas por mês, agenda ou automações."
+    },
+    {
+      "id": "api",
+      "name": "API para sistema externo",
+      "price": 49000,
+      "unit": "/mês por sistema",
+      "lead": "Até 10.000 envios por mês para cada ERP, loja ou sistema.",
+      "detail": "Dois sistemas têm franquias independentes, sem transferência de saldo. Regras, tarifas e limites da Meta continuam valendo. Bloco extra de 10.000 envios por sistema e ciclo em avaliação por R$ 49, sujeito a aceite."
+    },
+    {
+      "id": "agent",
+      "name": "Agente de IA para mensagens",
+      "price": null,
+      "unit": "Imagine Agentes de IA",
+      "lead": "Conecte um agente para qualificar e responder conversas.",
+      "detail": "Contrate a licença e acompanhe o consumo no Imagine Agentes de IA. Se já tem agente compatível, a conexão autorizada não cobra uma segunda licença."
+    }
+  ],
+  "proposals": [
+    {
+      "name": "Usuário extra",
+      "fee": 3900
+    },
+    {
+      "name": "Pacote de cinco usuários",
+      "fee": 14900
+    },
+    {
+      "name": "+1.000 pessoas com mensagens/mês",
+      "fee": 9900
+    },
+    {
+      "name": "+10.000 cadastros na agenda",
+      "fee": 1900
+    },
+    {
+      "name": "+10 fluxos de chatbot",
+      "fee": 4900
+    },
+    {
+      "name": "+5.000 execuções de automação",
+      "fee": 6900
+    },
+    {
+      "name": "+500 respostas na memória local",
+      "fee": 2900
+    },
+    {
+      "name": "+10 GB de armazenamento",
+      "fee": 3900
+    },
+    {
+      "name": "Retenção ampliada",
+      "fee": 4900
+    },
+    {
+      "name": "Conector gerenciado, sem cobrar a API novamente",
+      "fee": 9900
+    },
+    {
+      "name": "Acompanhamento de configuração",
+      "fee": 14900
+    }
+  ],
+  "once": [
+    {
+      "id": "setupVoice",
+      "name": "Ativação específica de voz",
+      "price": 49000,
+      "requires": "voice"
+    },
+    {
+      "id": "setupNumber",
+      "name": "Implantação por número extra",
+      "price": 19000,
+      "requires": "number"
+    },
+    {
+      "id": "setupApi",
+      "name": "Configuração assistida por sistema",
+      "price": 29000,
+      "requires": "api"
+    },
+    {
+      "id": "connector",
+      "name": "Configuração de conector padrão",
+      "price": 29000
+    },
+    {
+      "id": "flow",
+      "name": "Configurar um fluxo simples",
+      "price": 19000
+    },
+    {
+      "id": "faq",
+      "name": "Organizar até 50 respostas frequentes",
+      "price": 19000
+    },
+    {
+      "id": "import",
+      "name": "Importar uma base estruturada",
+      "price": 29000
+    },
+    {
+      "id": "custom",
+      "name": "Conector personalizado",
+      "price": null
+    }
+  ]
+}
