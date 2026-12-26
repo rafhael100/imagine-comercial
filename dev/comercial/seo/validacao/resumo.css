@@ -1,0 +1,14 @@
+#seo-review-dev{max-width:1100px;margin:0 auto;padding-bottom:18px;overflow-wrap:anywhere}
+#seo-review-dev .seo-review-grid{display:grid;grid-template-columns:1.1fr 1fr;gap:22px;align-items:start}
+#seo-review-dev .box{min-width:0;padding:clamp(17px,3vw,32px);border:1px solid #ddd;border-radius:14px}
+#seo-review-dev .box:last-child{background:#fffbf5;border-top:4px solid #f9941d}
+#seo-review-dev .line{display:flex;gap:8px;justify-content:space-between;flex-wrap:wrap;padding-block:12px;border-bottom:1px solid #e9e6e0}
+#seo-review-dev .box h2{font-size:21px;margin:18px 0 10px}
+#seo-review-dev .box h2:first-child{margin-top:0}
+#seo-review-dev .box p{margin:14px 0;font-size:15px;line-height:1.6;color:#424b46}
+#seo-review-dev .big{font-size:32px;color:#171b19}
+#seo-review-dev .btn{display:inline-flex;color:#1d211e;background:#f9941d;border-radius:8px;font-weight:700;padding:14px 18px}
+@media(max-width:800px){#seo-review-dev .seo-review-grid{grid-template-columns:1fr}}
+body:has(#seo-review-dev) #helper84:has(#chat84[hidden]){position:static;display:flex;align-items:center;justify-content:center;margin:0 auto 48px}
+body:has(#seo-review-dev) #helper84 #launch84{padding:10px 19px 10px 68px;width:auto;min-height:55px}
+body:has(#seo-review-dev) #launch84>span:not(.round84){display:block}
