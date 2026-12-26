@@ -2,6 +2,10 @@
 
 [Endereço de homologação](https://comercial-dev.imaginecomunica.com.br/servicos/seo/) · 26/12/2026
 
+## Atualização da vitrine
+
+A revisão [5417692](https://github.com/rafhael100/imagine-comercial/commit/5417692e0f71fa14073bdc7cc4610f0c90b1ba28) foi instalada no Dev. Consulte [pré-avaliação, PDF, revisão no Portal e reversão atual](validacao/README.md). O registro abaixo descreve a primeira instalação, anterior à extensão. Para reverter apenas a extensão, use o procedimento de validacao.
+
 ## Diagnóstico
 
 A rota ativa usava a oferta antiga de R$ 240, formulário de pedido e o guia comum. A vitrine Dev é composta por site81, product81 e basepage89 no serviço compartilhado da Conta. O conteúdo de main por si só não instala essa aplicação. A referência gráfica é Imagine_SEO_Pagina_Comercial_v01.html, com as decisões do pacote oficial v1.0. Este diretório contém uma extensão dos componentes já implantados.

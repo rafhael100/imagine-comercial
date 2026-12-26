@@ -2,6 +2,17 @@
 
 Etapa incremental da [vitrine v1](../README.md), sobre o código instalado em eb3342a. Mantém a versão comercial 1.0. Esta pasta não hospeda outra aplicação. O Comercial e o Portal Dev compartilham a composição da Conta e o tratamento HTTP de /contratar/api.
 
+## Versão em uso no Comercial Dev em 26/12/2026
+
+A revisão [5417692](https://github.com/rafhael100/imagine-comercial/commit/5417692e0f71fa14073bdc7cc4610f0c90b1ba28) foi instalada e verificada na [rota do Imagine SEO](https://comercial-dev.imaginecomunica.com.br/servicos/seo/). O ensaio sobre a base integral da Conta e a conferência da cópia anterior passaram. O serviço foi reiniciado e os testes de saúde da Conta e dos sete produtos com login único passaram.
+
+- O ensaio do servidor cobriu 306 combinações antes da troca. Após a troca, o teste HTTPS confirmou sete páginas do Comercial, a revisão do Portal, quatro consultas anônimas de simulação e o PDF preliminar.
+- Com as respostas HTTPS publicadas, o Chromium repetiu a regressão em oito larguras e o fluxo adicional em quatro. Sem erro JavaScript da aplicação ou rolagem horizontal nos tamanhos testados. O teste de navegação usa respostas reproduzidas e um visitante sintético.
+- Em sessão direta do navegador, o exame do HTML de /servicos/seo/ conferiu seis sinais e apontou a URL canônica para revisão. O PDF baixado refletiu o resultado. A escolha pelo Faísca abriu o Essencial. Duas páginas extras e um conteúdo avulso resultaram em R$ 628/mês e R$ 857 iniciais. A auditoria de 60 URLs em site Imagine resultou em R$ 680 uma única vez. A conferência do Portal preservou a política de escopo em ambos os casos.
+- A cópia de retorno desta etapa é seo-validacao-v2.before. O comando back do instalador desta revisão restaura a vitrine anterior, com os preços novos. A reversão foi ensaiada em memória. Não foi necessário reverter o Dev.
+
+Sites externos continuam sem leitura remota pela vitrine. A análise de HTML local não autentica o domínio. Auditoria completa, Google, execução nativa, operação de agentes e compra efetiva permanecem fora da homologação desta entrega. Nenhuma liberação de produção.
+
 ## O que muda
 
 - integrar.py aplica a extensão somente à base conferida. Usa o catálogo público da vitrine e os pontos de extensão de site81, do guia, da página de revisão do Portal e de respond80. Se algum encaixe mudar, interrompe a montagem. Os ícones decorativos do produto passam a usar SVG em linha.
@@ -13,7 +24,7 @@ Etapa incremental da [vitrine v1](../README.md), sobre o código instalado em eb
 
 ## Evidências locais de 26/12/2026
 
-Ensaios de engenharia com dados sintéticos em Chromium. O ensaio local recompõe a vitrine e o modelo de Portal disponível para teste. A etapa plan deve repetir os testes no código integral da VPS antes da troca.
+Ensaios de engenharia com dados sintéticos em Chromium. O ensaio local recompõe a vitrine e o modelo de Portal disponível para teste. A etapa plan repetiu os testes no código integral da VPS antes da troca.
 
 | Teste | Resultado observado |
 | --- | --- |
