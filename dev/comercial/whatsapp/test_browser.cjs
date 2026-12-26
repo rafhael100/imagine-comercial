@@ -6,8 +6,15 @@ const {chromium}=require('playwright-core');
 async function test() {
   const html=fs.readFileSync(0,'utf8');
   const shell=process.env.CHROMIUM ? null : (await import('@sparticuz/chromium')).default;
-  const browser=await chromium.launch({executablePath:process.env.CHROMIUM || await shell.executablePath(),
-    args:shell? shell.args.filter(x=>!x.startsWith('--disable-web-security')) : [],headless:true});
+  const executablePath=process.env.CHROMIUM || await shell.executablePath();
+  const env={...process.env};
+  if(shell) {
+    const dir=__dirname;
+    env.FONTCONFIG_FILE=dir+'/wa-fonts.conf';
+    fs.writeFileSync(env.FONTCONFIG_FILE,'<fontconfig><dir>'+dir+'/fonts/fonts</dir><cachedir>'+dir+'/fonts-cache</cachedir></fontconfig>');
+    env.LD_LIBRARY_PATH=[dir+'/deps/usr/lib/x86_64-linux-gnu',env.LD_LIBRARY_PATH].filter(Boolean).join(':');
+  }
+  const browser=await chromium.launch({executablePath,env,headless:true});
   const results=[];
   try {
     const page=await browser.newPage({serviceWorkers:'block'});
@@ -32,7 +39,7 @@ async function test() {
       console.log('Largura',w);
       await page.setViewportSize({width:w,height:w<500?844:930});
       await page.goto(url,{waitUntil:'load'});
-      await el('.w-total').first().waitFor();
+      await el('.w-total').first().waitFor().catch(e=>{throw new Error(errors.join(',')||e.message)});
       await page.emulateMedia({reducedMotion:'reduce'});
       await page.addStyleTag({content:'html{scroll-behavior:auto!important} *{transition:none!important;animation:none!important}'});
       assert.equal(await el('section').count(),8);
@@ -113,4 +120,4 @@ async function test() {
     console.log('QA OK',results.join('/'));
   } finally {await browser.close();}
 }
-test().catch(e=>{console.error(e.message.slice(0,370),e.stack.split('\n').find(t=>t.includes('test_browser.cjs')));process.exitCode=1;});
+test().catch(e=>{console.error(e.message.slice(0,560),e.stack.split('\n').find(t=>t.includes('test_browser.cjs')));process.exitCode=1;});
