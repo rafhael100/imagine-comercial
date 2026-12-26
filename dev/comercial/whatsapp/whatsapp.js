@@ -3,7 +3,7 @@
   'use strict';
   const catalog = /*CATALOG837*/null;
   const format = new Intl.NumberFormat('pt-BR', {style:'currency', currency:'BRL', maximumFractionDigits:0});
-  const brl = n => format.format(n);
+  const brl = cents => format.format(cents / 100);
   const units = v => Number.isFinite(+v) ? Math.max(0, Math.min(999, Math.floor(+v))) : 0;
   function calculate(data, planId, input) {
     const plan = data.plans.find(p => p.id === planId);
@@ -36,7 +36,7 @@
     const first = recurring+data.implementation;
     return {plan, count, monthly, addons, services, proposed, recurring, first, scenario:first+proposed, pending, external};
   }
-  if (typeof document === 'undefined') { module.exports = calculate; return; }
+  if (typeof document === 'undefined') { module.exports = {calculate,brl}; return; }
   const root = document.querySelector('#wa837');
   if (!root) return;
   const $ = id => root.querySelector('#w-'+id);

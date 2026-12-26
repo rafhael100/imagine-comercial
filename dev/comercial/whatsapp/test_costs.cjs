@@ -1,6 +1,6 @@
 const assert = require('node:assert/strict');
 const data = require('./catalog.json');
-const calculate = require('./whatsapp.js');
+const {calculate,brl} = require('./whatsapp.js');
 const quote=(id,inputs={})=>calculate(data,id,inputs);
 const basic='essencial', mid='profissional', top='escala';
 const cases = [
@@ -23,3 +23,6 @@ assert.equal(quote(mid,{agent:true}).external.length,1);
 assert(quote(mid,{custom:true}).pending[0].includes('sob consulta'));
 assert.equal(quote(mid,{api:2,number:2}).plan.people,2000);
 console.log('OK',cases.length,'composições e 6 regras de separação de valores');
+
+assert.equal(brl(178900).replace(/\s/g,' '),'R$ 1.789');
+assert.equal(brl(79000).replace(/\s/g,' '),'R$ 790');

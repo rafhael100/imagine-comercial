@@ -79,7 +79,7 @@ async function test() {
         assert(await item.locator('p').isVisible());
       }
       await widthTest();
-      assert((await summary()).includes('1.789'));
+      assert((await summary()).includes('1.789'), await summary());
       await el('[data-w-plan=essencial]').click();
       await el('[data-w-add=api]').click();
       assert((await summary()).includes('989') && (await summary()).includes('1.779'));
@@ -108,7 +108,7 @@ async function test() {
       await el('dialog [role=status]').filter({hasText:/copiado|selecionado/}).waitFor();
       await el('#w-close').click();
       await el('#w-reset').click();
-      assert((await summary()).includes('1.789'));
+      assert((await summary()).includes('1.789'), await summary());
       await el('[data-w-plan=escala]').click();
       assert((await summary()).includes('2.280'));
       await widthTest();
