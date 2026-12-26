@@ -35,6 +35,11 @@ def run(width,b):
  assert p.evaluate("Array.from(document.querySelectorAll('#crm677 a[href^=\"#\"]')).every(a=>document.querySelector(a.hash))")
  assert p.evaluate("document.querySelectorAll('[id]').length===new Set([...document.querySelectorAll('[id]')].map(e=>e.id)).size")
  assert q('#crm677 form').count()==0
+ assert q('#inicio .dash-head small').inner_text()=='Painel ilustrativo · dados fictícios'
+ assert q('#inicio .dash-metric small').all_inner_texts()==['Leads ativos','Oportunidades','Conversões']
+ assert q('#inicio .dash-metric b').all_inner_texts()==['248','64','21']
+ assert q('#inicio .dash-metric').evaluate_all("els=>els.every(el=>el.scrollWidth<=el.clientWidth)")
+ assert 'Total inicial estimado' in q('#simulador').inner_text()
  assert q('[data-help]').count()==51 and q('[data-case]').count()==6
  assert q('[data-template-case]').count()==4
  if width in [1440,768,390]:

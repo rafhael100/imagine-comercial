@@ -59,18 +59,18 @@
 #crm677 .dash-body{padding:22px;min-width:0}
 #crm677 .dash-head{display:flex;align-items:start;justify-content:space-between;gap:4px}
 #crm677 .dash-head strong{font-size:16px}
-#crm677 .dash-head small{display:block;color:#9ba7a0;font-size:10px}
+#crm677 .dash-head small{display:block;color:#545f59;font-size:12px}
 #crm677 .dash-state{border:1px solid #ffe5bf;background:#fff6e7;border-radius:99px;color:#a65e10;font-size:9px;font-weight:800;padding:5px 9px}
 #crm677 .dash-metrics{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:19px}
 #crm677 .dash-metric{background:#f9faf8;border:1px solid #eef1ed;border-radius:12px;padding:12px}
-#crm677 .dash-metric small{font-size:10px;display:block;color:#7b8880}
+#crm677 .dash-metric small{font-size:12px;display:block;color:#49554d;font-weight:600}
 #crm677 .dash-metric b{display:block;font-size:24px;margin-top:1px;letter-spacing:-.04em}
 #crm677 .dash-metric em{font-size:10px;color:var(--green);font-style:normal}
 #crm677 .dash-panels{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:10px}
 #crm677 .dash-card{background:white;border:1px solid #edf0ec;padding:12px;border-radius:12px}
 #crm677 .dash-card strong{font-size:12px}
 #crm677 .dash-row{display:flex;align-items:center;gap:8px;margin:10px 0}
-#crm677 .dash-row span{width:52px;font-size:9px;color:#839088}
+#crm677 .dash-row span{width:58px;font-size:11px;color:#49554d}
 #crm677 .dash-bar{height:8px;border-radius:4px;background:#e9ede8;flex:1;overflow:hidden}
 #crm677 .dash-bar i{display:block;background:var(--accent);height:100%;border-radius:4px}
 #crm677 .dash-card svg{width:100%;height:100px;max-height:115px}
@@ -250,11 +250,11 @@
 #crm677 .dash-metrics{gap:4px}
 #crm677 .dash-metric{padding:7px 5px}
 #crm677 .dash-metric b{font-size:17px}
-#crm677 .dash-metric small{font-size:8px}
+#crm677 .dash-metric small{font-size:10px;overflow-wrap:anywhere}
 #crm677 .dash-panels{gap:5px}
 #crm677 .dash-card{padding:8px}
 #crm677 .dash-card strong{font-size:10px}
-#crm677 .dash-row span{width:32px;font-size:8px}
+#crm677 .dash-row span{width:44px;font-size:10px}
 #crm677 .dash-row{gap:3px}
 #crm677 .dash-card svg{height:84px}
 #crm677 .features,#crm677 .addons{grid-template-columns:1fr}

@@ -16,6 +16,8 @@ def check(snapshot, env):
         new=integrate(snapshot)
         exec(new,env)
         release.check_http(True)
+        release.check_labels()
+        assert not release.is_previous_banner(new, new)
         assert [render(p) for p in paths]==before and old==(env['catalog80'](),env['PAGE80'])
         try:
             integrate(new)

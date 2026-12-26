@@ -29,6 +29,25 @@ def digest(b):
     return hashlib.sha256(b).hexdigest()
 
 
+def is_previous_banner(active, updated):
+    # Só o HTML e CSS da primeira edição de 67c2856 podem ser substituídos.
+    # Todo o restante da Conta, inclusive o JS, precisa ser idêntico.
+    key, stop = b'CRM677_PAGE = ', b'CRM677_JS = '
+    if any(code.count(key) != 1 or code.count(stop) != 1 for code in (active, updated)):
+        return False
+    before, _, rest = active.partition(key)
+    html_css, _, after = rest.partition(stop)
+    return (digest(key + html_css) == 'd188bb6b51d4fff9e36cd6053f247ad96978e232874536ce52da29ca4d937dce'
+            and updated.partition(key)[0] == before and updated.partition(stop)[2] == after)
+
+
+def check_labels():
+    page = read_route('/servicos/imagine-crm/')
+    for label, value in [('Leads ativos',248), ('Oportunidades',64), ('Conversões',21)]:
+        require(f'<small>{label}</small><b>{value}</b>'.encode() in page, 'Indicador divergente')
+    require(b'Total inicial estimado' in page, 'Resumo do simulador divergente')
+
+
 def read_route(path):
     return subprocess.check_output(['curl', '-qfsS', '--max-time', '8', '--noproxy', '*',
                                     '--resolve', HOST+':443:127.0.0.1', 'https://'+HOST+path],
@@ -102,10 +121,14 @@ def release(action, ops, env_flag):
         base = check_permissions(backup).read_bytes() if backup.exists() else active
         require(b'def centralAdminDev(' in base and b'def render25(' in base and b'R106' in base and b'def site81(path,nonce):' in base, 'Base Dev não reconhecida')
         updated = integrate(base)
-        require(active in (base, updated), 'Base mudou desde o backup')
+        upgrade = backup.exists() and is_previous_banner(active, updated)
+        require(active in (base, updated) or upgrade, 'Base mudou desde o backup')
+        require(not upgrade or action in ('plan', 'apply'), 'Use o instalador da versão ativa')
         installed = active == updated
         print('Base',digest(base),'candidato',digest(updated),flush=True)
-        check_http(installed)
+        check_http(installed or upgrade)
+        if installed:
+            check_labels()
         if action == 'verify' or installed == (action != 'back'):
             require(action != 'verify' or installed, 'Ainda não instalado')
             print('Dev conferido, sem alterações')
@@ -138,11 +161,23 @@ assert 'id="launch84"' in h and 'id="mainnav"' in h
                 stream.flush()
                 os.fsync(stream.fileno())
         require(check_permissions(backup).read_bytes() == base, 'Falha ao conferir backup')
+        if upgrade:
+            previous = ops / 'crm677.banner.before'
+            if not previous.exists():
+                with previous.open('xb') as stream:
+                    stream.write(active)
+                    stream.flush()
+                    os.fsync(stream.fileno())
+            require(check_permissions(previous).read_bytes() == active, 'Backup do banner divergente')
         def health():
             time.sleep(2)
             x.ns['health']()
+        def verify_http(expect_latest):
+            check_http(expect_latest or upgrade)
+            if expect_latest:
+                check_labels()
         transition(active, target, action == 'apply', path.read_bytes, lambda data: ns['new106'](path,data),
-                   x.ns['restart'], health, check_http)
+                   x.ns['restart'], health, verify_http)
         print('Vitrine Dev OK' if action == 'apply' else 'Versão anterior OK')
 
 
