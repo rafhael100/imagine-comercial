@@ -25,6 +25,17 @@ A rota ativa usava a oferta antiga de R$ 240, formulário de pedido e o guia com
 | 26 a 29 | Papéis do Comercial, Conta, Portal, SEO, Sites e Agentes preservados. Rotinas dos agentes, ciclo de vida, supervisão e custos administrativos ficam fora do cliente e pendem de validação operacional. |
 | 30 e 31 | Página contínua, catálogo, testes e etapas de liberação. A entrega da vitrine não homologa os serviços conectados. |
 
+## Publicação no Dev em 26/12/2026
+
+A [revisão eb3342a](https://github.com/rafhael100/imagine-comercial/commit/eb3342a49c0f59f57bb7c96e73ee92d2e006669c) foi instalada na [vitrine SEO do Dev](https://comercial-dev.imaginecomunica.com.br/servicos/seo/) após validação da base ativa, do manifesto e do candidato renderizado na VPS. A operação conferiu o backup antes da troca. O serviço compartilhado da Conta Dev ficou ativo. A verificação seguinte encontrou a mesma versão e preservou os arquivos.
+
+- HTTPS passou na página de SEO, início, comparação, WhatsApp, CRM, Social e Performance. No navegador, início e comparação exibiram R$ 399/mês como preço de entrada. Nenhuma das três páginas verificadas visualmente conservou a oferta de R$ 240.
+- Na VPS, 162 combinações de preço e oito testes Python passaram. O Chromium testou tanto o candidato quanto a resposta pública obtida por HTTPS após a instalação. Foram verificadas oito larguras, de 320 a 1440 px, com a rede adicional bloqueada. Não houve erros de JavaScript da página, envios operacionais ou rolagem horizontal do documento.
+- Na sessão direta do navegador, o Faísca explicou a verificação local de formato e encaminhou a escolha ao Essencial. A revisão de um site de terceiros mostrou R$ 628 recorrentes e R$ 857 iniciais, com execução pela equipe do cliente. A auditoria com um bloco extra mostrou 60 URLs, R$ 680 uma única vez e mensalidade zero. Conferidos também o comparativo e a resposta do FAQ sobre posicionamento.
+- O ensaio real da vitrine não executa auditoria de domínio, escrita em sites, OAuth, agente de operação, contratação ou pagamento. Esses fluxos permanecem pendentes de homologação independente.
+
+Para reproduzir ou reverter a instalação, usar a revisão de código acima. O registro posterior é apenas documental. A volta foi testada em simulação, sem retirar a página instalada do ar.
+
 ## Ensaios antes da instalação
 
 Na reconstituição local dos componentes do Comercial foram usados dados sintéticos. O ensaio da versão exata que está na VPS é uma verificação adicional obrigatória do instalador.
