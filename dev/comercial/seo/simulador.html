@@ -1,0 +1,75 @@
+<section class="se-section" id="simulador" aria-labelledby="se-sim-title">
+ <div class="se-container"><div class="se-section-title"><span class="se-eyebrow">Simulador comercial</span>
+ <h2 tabindex="-1" id="se-sim-title">Monte seu investimento com clareza.</h2>
+ <p>Compare a mensalidade com os serviços avulsos. Simular ou revisar não cria pedido, contrato ou cobrança.</p></div>
+ <div class="se-sim-grid">
+  <div class="se-sim-inputs">
+   <fieldset class="se-field"><legend>1. Escolha a modalidade</legend>
+    <div class="se-choices">
+     <button class="se-segbtn" type="button" data-se-mode="mensal" aria-pressed="true">Gestão mensal</button>
+     <button class="se-segbtn" type="button" data-se-mode="auditoria" aria-pressed="false">Auditoria avulsa</button>
+    </div>
+   </fieldset>
+   <div class="se-field" id="se-month"><label for="se-plan">2. Plano mensal</label><select id="se-plan">{{options}}</select></div>
+   <p class="se-preview-box" id="se-audit-info" hidden>Um domínio, até {{urls}} URLs, {{themes}} temas e {{rivals}} concorrentes. O PDF traz um diagnóstico e recomendações. A auditoria nunca altera o site.</p>
+   <fieldset class="se-field"><legend id="se-site-label">3. Seu site</legend>
+    <div class="se-choices">
+     <button class="se-segbtn" type="button" data-se-site="imagine" aria-pressed="false">Site Imagine</button>
+     <button class="se-segbtn" type="button" data-se-site="externo" aria-pressed="true">Site de terceiros</button>
+    </div>
+    <p id="se-policy" class="se-preview-box se-warning" role="status"></p>
+   </fieldset>
+   <div id="se-recurring">
+    <fieldset class="se-field"><legend>4. Adicionais mensais opcionais</legend>{{monthly}}</fieldset>
+    <div class="se-field"><h3>Conteúdos avulsos</h3>
+     <div class="se-counter-row"><span>{{article}} por conteúdo</span><div class="se-counter">
+      <button type="button" data-less="conteudo_um" aria-label="Reduzir conteúdos extras">−</button>
+      <output id="se-conteudo_um" aria-label="Conteúdos extras">0</output>
+      <button type="button" data-more="conteudo_um" aria-label="Aumentar conteúdos extras">+</button>
+     </div></div>
+    </div>
+   </div>
+   <div id="se-blocks" class="se-field" hidden><h3>Blocos extras de auditoria</h3>
+    <div class="se-counter-row"><span>{{block}} por bloco de 30 URLs</span><div class="se-counter">
+     <button type="button" data-less="auditoria_urls_trinta" aria-label="Reduzir blocos de URLs">−</button>
+     <output id="se-auditoria_urls_trinta" aria-label="Blocos de URLs">0</output>
+     <button type="button" data-more="auditoria_urls_trinta" aria-label="Aumentar blocos de URLs">+</button>
+    </div></div>
+   </div>
+   <fieldset class="se-field"><legend>Avaliação à parte</legend>
+    <label class="se-checkline"><input type="checkbox" name="dominio_adicional">Outro domínio com plano e contrato próprios</label>
+    <label class="se-checkline"><input type="checkbox" name="projetos_complexos">Projeto complexo sob orçamento</label>
+   </fieldset>
+   <div class="se-choices"><button class="se-btn se-outline" type="button" id="se-reset">Restaurar simulação</button>
+   <button class="se-btn se-outline" type="button" id="se-help">Pedir ajuda ao Faísca</button></div>
+  </div>
+  <aside class="se-sim-total" aria-label="Resumo do investimento">
+   <span class="se-eyebrow">Resumo do investimento</span>
+   <div aria-live="polite" aria-atomic="true">
+    <h3 id="se-name"></h3><p id="se-units"></p>
+    <div class="se-total-row"><span id="se-base-label">Plano</span><b id="se-base"></b></div>
+    <div class="se-total-row"><span>Adicionais mensais</span><b id="se-add"></b></div>
+    <div class="se-total-row"><span>Serviços avulsos</span><b id="se-single"></b></div>
+    <div class="se-total-row"><span>Implantação obrigatória</span><b>R$ 0,00</b></div>
+    <div class="se-total-row se-major"><span>Mensalidade</span><b id="se-fee"></b></div>
+    <div class="se-total-row se-primary"><span>Valor inicial de referência</span><b id="se-total"></b></div>
+    <p id="se-quote" class="se-preview-box" hidden></p>
+   </div>
+   <p class="se-total-note">Uma mensalidade mais os avulsos escolhidos, ou apenas a auditoria com seus blocos. O Portal confirma vencimento e eventuais proporcionais antes do aceite.</p>
+   <button class="se-btn se-orange" id="se-review" type="button">Revisar minha seleção ↗</button>
+   <button class="se-btn se-outline" id="se-copy" type="button">Copiar resumo da simulação</button>
+   <p id="se-feedback" role="status"></p>
+   <textarea hidden readonly id="se-manual" aria-label="Resumo para copiar manualmente"></textarea>
+   <p class="se-mini-info">Nenhum adicional é ativado automaticamente. A contratação pelo Portal ainda está em homologação.</p>
+  </aside>
+ </div></div>
+ <dialog id="se-dialog" aria-labelledby="se-dialog-title">
+  <span class="se-eyebrow">Imagine SEO · Ambiente Dev</span>
+  <h2 id="se-dialog-title">Revise sua seleção</h2>
+  <p id="se-review-text"></p>
+  <p class="se-preview-box se-warning" id="se-review-rule"></p>
+  <p>O Portal vai apresentar o Contrato-Mestre e o termo de SEO para aceite único. Esta revisão não altera o carrinho, não ativa serviços e não envia dados ao Portal.</p>
+  <div class="se-choices"><button class="se-btn se-orange" type="button" id="se-close">Voltar ao simulador</button>
+  <a class="se-btn se-outline" href="/contato/">Falar com a Imagine</a></div>
+ </dialog>
+</section>
