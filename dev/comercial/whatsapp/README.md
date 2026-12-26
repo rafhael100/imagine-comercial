@@ -13,9 +13,23 @@ O Dev serve a vitrine com site81, product81 e basepage89 da Conta. A página ant
 - catalog.json guarda preços em centavos e distingue propostas. whatsapp.js opera no navegador e só copia o resumo por comando do visitante. O simulador não envia seleções ao checkout anterior. Nenhuma mudança em contratos, pedidos, catálogo de faturamento, números, campanhas ou credenciais.
 - A homologação da vitrine não atesta a operação de voz, envio, chatbot, retenção, integrações nem Saúde dos Contatos. Franquias em avaliação e serviços pontuais ficam fora dos valores conhecidos.
 
+## Resultado da publicação em 26/12/2026
+
+A [revisão 76c81c1](https://github.com/rafhael100/imagine-comercial/commit/76c81c1bf807650ba36f0aaad6adf27d0de74cd2) foi instalada na [vitrine de homologação](https://comercial-dev.imaginecomunica.com.br/servicos/imagine-whatsapp/). O instalador conferiu a cópia de segurança antes da troca. O serviço ficou ativo. A segunda verificação confirmou a versão instalada sem reaplicar alterações. As rotas HTTPS do WhatsApp, CRM, Social e Performance passaram nas duas verificações.
+
+O comando `python3 -IB qa.py 76c81c1bf807650ba36f0aaad6adf27d0de74cd2 live` obteve a página publicada por HTTPS e testou essa resposta em Chromium com as demais requisições bloqueadas.
+
+| Verificação após a instalação | Resultado |
+| --- | --- |
+| Preços, composição e integração | 14 simulações, 6 regras de separação de valores e 3 testes Python passaram |
+| 1440, 1365, 768, 390, 375 e 320 px | Passaram as oito âncoras, explicações, comparação com 15 linhas, perguntas frequentes e simulador. O documento permaneceu sem rolagem horizontal |
+| Navegador conectado diretamente ao Dev | Banner e central ilustrativa, três planos, explicação de pessoas por ciclo e atalho do Profissional conferidos. A largura do conteúdo coincidiu com os 1348 px disponíveis |
+| Profissional, voz IA e uma API | R$ 999 + R$ 590 + R$ 490 = R$ 2.079 mensais. Com a implementação de R$ 790, o primeiro ciclo conhecido foi R$ 2.869. Ativação de voz, itens pendentes e tarifas da Meta ficaram à parte |
+| Restaurar simulação | Voltou a R$ 999 mensais e R$ 1.789 no primeiro ciclo. Nenhum pedido foi enviado |
+
 ## Evidências antes da instalação
 
-Na revisão 0721272, a resposta pública anterior foi usada como base para inserir o componente em memória e testar o resultado no Chromium. O teste usa a navegação, os estilos e o JavaScript existentes. Nesta etapa o Faísca e a chamada final ainda usam a resposta anterior. A verificação final deve usar a resposta publicada sem montagem.
+Na revisão 0721272, a resposta pública anterior foi usada como base para inserir o componente em memória e testar o resultado no Chromium. O ensaio preservou a navegação, os estilos, o JavaScript, o Faísca e a chamada final da resposta anterior. A validação após a instalação usou a resposta publicada sem montagem.
 
 | Verificação | Resultado do ensaio |
 | --- | --- |
