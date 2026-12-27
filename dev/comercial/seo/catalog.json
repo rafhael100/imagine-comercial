@@ -1,0 +1,106 @@
+{
+  "produto": "Imagine SEO",
+  "versao_comercial": "1.0",
+  "moeda": "BRL",
+  "implantacao_obrigatoria": 0,
+  "planos": {
+    "essencial": {
+      "nome": "Essencial",
+      "mensalidade_centavos": 39900,
+      "dominios": 1,
+      "temas": 10,
+      "paginas_mes": 2,
+      "conteudos_mes": 0,
+      "concorrentes": "basico",
+      "geo_aeo": false,
+      "tecnica": "Mensal",
+      "ia": "Não incluída",
+      "local": "Básico"
+    },
+    "growth": {
+      "nome": "Growth",
+      "mensalidade_centavos": 89900,
+      "dominios": 1,
+      "temas": 30,
+      "paginas_mes": 5,
+      "conteudos_mes": 2,
+      "concorrentes": 3,
+      "geo_aeo": true,
+      "tecnica": "Quinzenal",
+      "ia": "Básica · mensal",
+      "local": "Avançado"
+    },
+    "autoridade": {
+      "nome": "Autoridade",
+      "mensalidade_centavos": 159000,
+      "dominios": 1,
+      "temas": 60,
+      "paginas_mes": 10,
+      "conteudos_mes": 4,
+      "concorrentes": 5,
+      "geo_aeo": true,
+      "tecnica": "Semanal",
+      "ia": "Avançada · quinzenal",
+      "local": "Avançado"
+    }
+  },
+  "auditoria_avulsa": {
+    "preco_unico_centavos": 49000,
+    "dominios": 1,
+    "urls": 30,
+    "temas": 10,
+    "concorrentes": 2,
+    "prazo_dias_uteis": 10,
+    "implementacao": false
+  },
+  "adicionais": {
+    "paginas_duas": {
+      "preco_centavos": 22900,
+      "recorrencia": "mensal",
+      "nome": "2 páginas extras"
+    },
+    "conteudo_um": {
+      "preco_centavos": 22900,
+      "recorrencia": "unico",
+      "nome": "1 conteúdo SEO extra"
+    },
+    "temas_dez": {
+      "preco_centavos": 6900,
+      "recorrencia": "mensal",
+      "nome": "10 temas extras"
+    },
+    "concorrentes_dois": {
+      "preco_centavos": 14900,
+      "recorrencia": "mensal",
+      "nome": "2 concorrentes extras"
+    },
+    "auditoria_urls_trinta": {
+      "preco_centavos": 19000,
+      "recorrencia": "unico",
+      "nome": "30 URLs extras"
+    },
+    "dominio_adicional": {
+      "tipo": "novo_plano_independente",
+      "nome": "Domínio adicional"
+    },
+    "projetos_complexos": {
+      "tipo": "orcamento",
+      "nome": "Projeto complexo"
+    }
+  },
+  "execucao": {
+    "sites_imagine": "escrita_nativa_somente_com_permissoes_e_aprovacoes",
+    "sites_externos": "somente_analises_orientacoes_recomendacoes_conteudos_sem_escrita",
+    "auditoria_avulsa": "nunca_edita_site"
+  },
+  "integracoes_google": {
+    "gsc": "recomendado_readonly",
+    "ga4": "opcional_readonly",
+    "business_profile": "futuro"
+  },
+  "descontos": {
+    "permanente_sites": false,
+    "credito_auditoria": false
+  },
+  "ferramentas_e_ia_incluidas": true
+}
