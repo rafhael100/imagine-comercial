@@ -4,13 +4,13 @@ from pathlib import Path
 
 ROOT=Path(__file__).resolve().parent
 FILES={
-    "ensaios.py": "1d8f99bd150625b7f4220139dda840bc55246d298a46029b9239786b65ac5ffb",
+    "ensaios.py": "a929db0e6083271e81aee09d38908d6ebc57187521697246cea5a9b0415943bf",
     "integrar.py": "dc7dc3555b4efefb231ffeedea7e05e7682279f8335f0e0642d2f05952492042",
     "painel.css": "88507bd7578ca6bb0f5d545cbd1e20d0dc4b6f081bccce7f8db2db420e379a1e",
     "painel.js": "a8f21e4f6c81c425d3e29fdd73731d93d2fd9e752ffbc6043da57645bf72a5d1",
-    "painel.py": "7cbcd73898cd4632b560822d75a8c955fec05f0546e5a4b5ff1b682f63e637d7",
-    "projeto.py": "39f6fe2c6f21444a3ce58d99233f6b93d562f686328ec0ebba66b0ed8bc3a709",
-    "release.py": "9a42d94b53aeb80aea7dc2b928e2e794c36e665983a7e1623adf14642964e660",
+    "painel.py": "120256cb735029837a05b8c8766664d4701a8bf5e7c1738a222e245596a4f021",
+    "projeto.py": "cfe775535fd50380e4fd01d2b9265f6347da307b8a947ff96cdc62cb66fe7207",
+    "release.py": "e906e8d2ddc1051b0d99bc3a46c0fcf9193e71b4e46ba8473e5bc1f9ae53111a",
     "test_browser.cjs": "f0c298c7f42f1ea0679e82cb0de68524898ffbc0d5d2c7cb6b6e124b1b1c2edf",
     "test_release.py": "680e808b7b6f33736cf07fa49aaf68a9040b2c4968d7ea36f9f39a73e73fb780"
 }

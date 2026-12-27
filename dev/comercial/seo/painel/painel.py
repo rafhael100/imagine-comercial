@@ -192,6 +192,14 @@ class SeoClienteDev(SeoTrilhaDev):
             def post(i,v,op,label,h):
                 if op=='ok':h+=self.tick('confirm','Conferi o conteúdo e aprovo somente esta versão editorial.')
                 return self.form(op,label,h,i,v,True)
+            if self.pageid in self.incomplete:
+                v,_,d=self.incomplete[self.pageid]
+                h='<p class="notice">O registro anterior não contém todos os campos. Preencha os dados da página para salvar uma nova versão. O histórico será preservado.</p>'
+                if d.get('arch') or d.get('series'):
+                    return '<p>Este registro incompleto precisa de revisão da equipe para preservar o arquivo e as medições.</p>'
+                return h+editor24('seo',{},lambda op,label,fields:post(self.pageid,v,op,'Salvar nova versão',fields))
+            if self.pageid and self.q.get('rev'):
+                self.page_version(db,self.pageid,self.q['rev'])
             h=workspace24(db,self.scope,{k:v for k,v in self.q.items() if k in ('i','edit','rev')},post)
             h=h.replace('href="painel"','href="'+E(self.link('paginas'))+'"').replace('href="?i=','href="'+E(self.link('paginas'))+'&amp;i=')
             if not self.pageid and self.pid:
@@ -201,6 +209,8 @@ class SeoClienteDev(SeoTrilhaDev):
         archive=self.q.get('archive')=='1'
         rows={i:r for i,r in self.rows.items() if bool(r[2].get('arch'))==archive} if archive or self.q.get('all') else self.pages
         h='<div class="row">'+self.a('paginas','+ Analisar página','btn',edit=1)+self.a('paginas','Do projeto')+self.a('paginas','Todas as páginas',all=1)+self.a('paginas','Arquivo',archive=1)+'</div>'
+        for i,(_,stamp,_) in self.incomplete.items():
+            h+='<p class="notice">'+self.a('paginas','Revisar cadastro incompleto de '+stamp+' →',i=i)+'</p>'
         h+='<p class="notice">Revise o texto de cada URL, acompanhe versões e registre as métricas da busca. A análise usa o conteúdo que você informar.</p>'
         if rows:
             h+='<input type="search" aria-label="Filtrar páginas" id="filter" placeholder="Buscar por página ou termo"><div class="grid">'

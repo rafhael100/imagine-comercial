@@ -60,6 +60,9 @@ def exercise(g):
                   copy='Consultoria por segmento. '*30,p=pid,i='')
         get('editor',t='paginas',edit='1',p=pid)
         key=post('edit',**form)['i']
+        with g['closing'](g['openPanel24']()) as db:
+            saved=g['all24'](db,(g['O'],g['P'],'seo'))[key][2]
+            assert saved['c']['url']==form['url'] and saved['c']['copy']==form['copy'].strip()
         post('edit',allowed=False,**dict(form,url='https://loja.example.test/outra'))
         post('edit',allowed=False,**dict(form,url='https://outro.example.test/'))
         date=g['now24']().date()
@@ -113,6 +116,17 @@ def exercise(g):
         signal(pid2,'segundo.example.test/item-30',2,False)
         signal(pid2,'segundo.example.test/item-29',2)
         assert '30 de 30' in get('lote',t='diagnostico',p=pid2)
+        previous='abcdeffedcba1234'
+        with g['closing'](g['openPanel24']()) as db:
+            g['save24'](db,(g['O'],g['P'],'seo'),previous,0,'Versão 1',dict(c=None,rev=1,state='Rascunho'))
+            db.commit()
+        assert 'Revisar cadastro incompleto' in get(t='paginas',p=pid2)
+        assert 'Salvar nova versão' in get(t='paginas',p=pid2,i=previous)
+        clean=dict(form,p=pid2,i=previous,url='https://segundo.example.test/guia')
+        assert post('edit',1,**clean)['i']==previous
+        post('restore',2,p=pid2,i=previous,rev='1',allowed=False)
+        post('restore',2,p=pid2,i=previous,rev='2')
+        assert '8 critérios' in get(p=pid2,i=previous)
         g.update(O='empresa-teste-b')
         assert 'loja.example.test' not in get(t='exportar')
         deny(lambda:get(t='relatorios',p=pid))
