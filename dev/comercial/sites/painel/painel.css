@@ -1,0 +1,36 @@
+/* Complementos de Sites para o painel compartilhado */
+[hidden]{display:none!important}
+.card+.card,.card+.duo,.card+.hero,.hero+.card,.pair+.card{margin-top:20px}
+.row,.pagenav,.project,.mockhead{display:flex;gap:12px;align-items:center;flex-wrap:wrap}
+.pagenav{margin:14px 0}.pill,.quiet,.fields span{border:1px solid var(--line);border-radius:10px;background:#f7f8f6;padding:9px 14px;color:var(--ink);font-size:14px}
+.pill.active,b.pill{background:#ffedcf;border-color:#f5c78c;color:#783904}
+.project,.mockhead{justify-content:space-between;border-top:1px solid var(--line);padding:16px 0}
+.project>div{flex:1 1 240px;min-width:0}.project h3{margin:5px 0}.project p{margin:0}
+input[type=color]{height:46px;padding:4px;cursor:pointer}
+.card h2.space{margin-top:26px}
+form,button,select,.pair>*,.row>*{max-width:100%;min-width:0}
+button{white-space:normal;overflow-wrap:anywhere}
+details.switch[open]{max-height:355px;overflow:auto}
+.snippet,.diff>div{background:#f7f8f6;border-radius:13px;padding:19px}.snippet h3{font-size:19px;margin:6px 0}.snippet p{margin:3px 0}
+.diff>div+div{background:#fff6e9}.diff p,.mock p{white-space:pre-line}
+#site-sample{margin:22px auto 0;background:white;container-type:inline-size}
+#site-sample.compact{max-width:354px;box-shadow:0 4px 24px #1112;border-radius:18px}
+.mock{padding:0 clamp(15px,5cqw,50px) 24px;border-radius:16px;border:1px solid var(--line);color:#212422}
+.mockhead{border:0;border-bottom:1px solid var(--line)}
+.mockhead strong{font-size:20px;letter-spacing:-.045em}
+.mockhead span,.mock p:last-child{color:#5c605e;font-size:13px}
+.pitch h3{font-size:clamp(23px,5.8cqw,46px);max-width:22ch;letter-spacing:-.045em;margin:7% 0 14px}
+.pitch p{font-size:clamp(15px,2cqw,19px);max-width:70ch}
+.mock ul{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(175px,100%),1fr));gap:12px;list-style:none;padding:0}
+.mock li{background:#f5f6f3;border-radius:10px;padding:14px;font-weight:600}
+.fields{display:grid;gap:12px;max-width:380px}.fields span{background:white}
+.example{color:white;background:#222624;padding:14px 20px;display:inline-block;border-radius:9px}
+@media(max-width:740px){.project{align-items:start;flex-direction:column}.project>div{flex:auto}.row,.pagenav{gap:9px}.card .pill{padding:8px 10px}.hero small{max-width:73%}}
+@media(max-height:875px){aside{position:static}}
+
+.duo>.card+.card{margin-top:0}
+b.pill{display:inline-block;margin:4px 0 7px}
+.example{font-size:16px;line-height:1.45}
+.switch summary{overflow-wrap:anywhere}
+@media(max-width:740px){.pagenav .pill,header nav a,header nav button{min-height:36px;display:inline-flex;align-items:center}.hero p{margin-top:25px}}
+aside nav a em{color:#261806}
