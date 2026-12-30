@@ -146,6 +146,12 @@ class SitesClienteDev(SitesTrilhaDev):
         f+=self.field('offer','Serviços, produtos e diferenciais',c.get('offer',''),600,area=True)
         f+='<div class="pair">'+self.field('region','Região de atendimento (opcional)',c.get('region',''),130,required=False)
         f+=self.field('domain','Domínio pretendido (opcional)',c.get('domain',''),253,'empresa.com.br',required=False)+'</div>'
+        priv=c.get('privacy') or {}
+        f+='<h3>Privacidade do site</h3><p>Informe apenas dados públicos da organização. Você pode salvar e completar antes da revisão. Se o site não coleta dados, explique isso nos campos correspondentes.</p>'
+        for k,(label,limit) in SitesPrivacy.labels.items():
+            f+=self.field(k,label,priv.get(k,''),limit,area=limit>300,required=False)
+        f+=self.select('priv_mode','Recursos previstos',SitesPrivacy.modes,priv.get('priv_mode','essenciais'))
+        f+='<p>Medição de audiência, publicidade, vídeos externos e chat precisam de integração e nova verificação antes da entrega.</p>'
         f+='<p>Você pode informar o domínio depois. Não alteramos o DNS. Mudanças no briefing exigem nova revisão.</p>'
         return h+self.form('novo' if new else 'briefing','Salvar e preparar a marca →',f)+'</section>'
 
@@ -204,22 +210,30 @@ class SitesClienteDev(SitesTrilhaDev):
 
 
     def sample(self,p,export=False):
-        c=self.c
+        return self.sample_for(self.c,p,export)
+
+    @staticmethod
+    def sample_for(c,p,export=False,live=False):
         color=c.get('color','')
         if not re.fullmatch('#[a-fA-F0-9]{6}',color):color='#F9941D'
         title='h1' if export else 'h3'
-        h='<article class="mock" style="border-top:6px solid '+color+'"><div class="mockhead"><strong>'+E(c.get('brand') or self.name)+'</strong>'
+        h='<article class="mock" style="border-top:6px solid '+color+'"><div class="mockhead"><strong>'+E(c.get('brand') or c.get('name',''))+'</strong>'
         h+='<span>'+E(p['title'])+'</span></div><div class="pitch"><'+title+'>'+E(p['headline'])+'</'+title+'><p>'+E(p['copy'])+'</p></div>'
         h+='<ul>'+''.join('<li>'+E(x.strip())+'</li>' for x in p['benefits'].splitlines() if x.strip())+'</ul>'
         if p.get('extra'):h+='<p>'+E(p['extra'])+'</p>'
-        if self.kind=='Landing page' and p.get('form'):
+        if c.get('kind')=='Landing page' and p.get('form'):
             h+='<div class="fields"><b>Formulário ilustrativo</b>'+''.join('<span>'+E(x.strip())+'</span>' for x in p['form'].split(',') if x.strip())+'</div>'
-        return h+'<p><strong class="example">'+E(p['cta'])+' →</strong></p><p>Destino previsto · '+E(p['url'])+'</p></article>'
+        return h+'<p><strong class="example">'+E(p['cta'])+' →</strong></p><p>Destino previsto · '+E(p['url'])+'</p></article>'+SitesPrivacy.footer(c,live)
 
     def view_previa(self,db):
         if not self.pg:return self.hero('Prepare a primeira página','A prévia usa o conteúdo que você salvar no projeto.','paginas','Descrever página')
         h=self.tabs('previa')+'<section class="card"><div class="between"><h2>Versão '+str(self.rev)+' · '+E(self.state)+'</h2><button class="quiet" type="button" aria-pressed="false" id="mobile-view">Ver no celular</button></div>'
         h+='<p>Prévia do conteúdo. O desenho final é produzido pela Imagine. Botões e formulários são ilustrativos.</p><div id="site-sample">'+self.sample(self.pg)+'</div></section>'
+        if not SitesPrivacy.valid(self.c):
+            return h+self.a('briefing','Completar privacidade no briefing →')
+        if self.c['privacy']['priv_mode']=='leitura':
+            doc=SitesPrivacy.document(self.scope,self.pid,self.c,self.pg)
+            h+=self.download('Testar preferências de leitura em HTML','demonstracao-leitura.html','text/html',doc.encode())
         if self.archived:return h+self.a('projetos','Voltar ao arquivo',archive=1)
         if self.state=='Rascunho' and all(s[-1] for s in self.stages()[:4]):
             h+='<section class="card"><h2>Enviar para revisão</h2>'+self.form('review','Iniciar revisão no painel',self.tick('preview','Conferi o texto, as páginas e o destino de cada botão desta versão.'))+'</section>'
@@ -247,6 +261,9 @@ class SitesClienteDev(SitesTrilhaDev):
     def flatten(self,c):
         result={name:c.get(key,'') for key,name in [('name','Projeto'),('kind','Formato'),('brief','Público'),('offer','Oferta'),('region','Região'),('goal','Objetivo'),
                ('domain','Domínio'),('brand','Marca'),('color','Cor'),('tone','Tom de voz'),('directions','Direção visual')]}
+        privacy=c.get('privacy') or {}
+        for k,(label,_) in SitesPrivacy.labels.items():result[label]=privacy.get(k,'')
+        result['Recursos de privacidade']=SitesPrivacy.modes.get(privacy.get('priv_mode'),'Pendente')
         for i,m in enumerate(c.get('materials',[]),1):
             result['Material '+str(i)]=' · '.join(m.get(k,'') for k in ('name','url','note'))
         for i,p in enumerate(c.get('pages',[]),1):
@@ -281,7 +298,9 @@ class SitesClienteDev(SitesTrilhaDev):
     def view_entrega(self,db):
         h='<section class="card"><small>Endereço pretendido</small><h2>'+E(self.c.get('domain') or 'Domínio a definir')+'</h2><p>'+self.a('briefing','Revisar endereço no briefing →')+'</p>'
         h+='<p>A confirmação do domínio, o DNS e o certificado HTTPS ficam com a equipe técnica. Nenhuma publicação acontece aqui.</p></section>'
-        if self.ready:h+='<div class="notice">Conferência concluída para a versão '+str(self.rev)+'. Entrega oficial e publicação ainda não confirmadas.</div>'
+        if not SitesPrivacy.current(self.scope,self.pid,self.data):
+            h+='<p>Privacidade pendente para esta versão. Confira os dados no briefing e encaminhe a prévia para revisão.</p>'
+        elif self.ready:h+='<div class="notice">Conferência concluída para a versão '+str(self.rev)+'. Entrega oficial e publicação ainda não confirmadas.</div>'
         elif self.approved and self.c.get('domain'):
             f=self.tick('domain_ok','Conferi o endereço pretendido.')+self.tick('content_ok','Conferi os textos, os contatos e os botões.')+self.tick('privacy_ok','Revisei a autorização dos materiais e os campos previstos no formulário.')
             h+='<section class="card"><h2>Antes da entrega</h2>'+self.form('check','Concluir conferência',f)+'</section>'
@@ -313,7 +332,7 @@ class SitesClienteDev(SitesTrilhaDev):
         content=dict(projeto=self.c,versao=self.rev,estado=self.state,pedidos=self.tickets,conferido=self.ready)
         h+=self.download('Baixar dados em JSON','Imagine-Sites.json','application/json',json.dumps(content,ensure_ascii=False,indent=2).encode())
         h+='</div></section><section class="card"><h2>Conteúdo aprovado</h2>'
-        if self.approved and self.pages:
+        if self.approved and self.pages and SitesPrivacy.current(self.scope,self.pid,self.data):
             h+='<p>O HTML de leitura contém os textos aprovados. Formulários e botões permanecem inativos.</p><div class="row">'
             for i,p in enumerate(self.pages,1):
                 text='<!doctype html><html lang="pt-BR"><meta charset="utf-8"><meta name="robots" content="noindex,nofollow"><meta name="viewport" content="width=device-width,initial-scale=1"><title>'+E(p['title'])+'</title><main>'+self.sample(p,True)+'</main></html>'

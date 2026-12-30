@@ -4,15 +4,18 @@ from pathlib import Path
 
 ROOT=Path(__file__).resolve().parent
 FILES={
-    "ensaios.py": "fac3f8537688db077d98f0c7ef7f9e4ac22f13065d9081dd759361b7f3c7185f",
-    "integrar.py": "51d86f5f2294e8e25c203f6c980601998826309937c565678e8b84818871929d",
+    "ensaios.py": "d3aee6f0ede4d7df0ace4dabe66d05f0e65dc5a7c7585e6cc0a212aaab50d28c",
+    "integrar.py": "21072373b00ef5c9709920d4b4c2f4fd1a6b76a0d5902881e223b58e38cea1c6",
     "painel.css": "ade3de485d206bcaced984b0cb808ae847bb6d514fed0d8de8f48be1f6231d19",
     "painel.js": "fe21c80ea82907c3a7edae63cb94917f0959861fdd7ed50d847aeb92feffee38",
-    "painel.py": "989a93fe4d0bc2ea10581c56a564f504ee8bbb24ff0779ef0caea7f58beef725",
-    "projeto.py": "b2e4961e28039464362c93fd0e11ad809a61e32e079a7c65919122b680c99cb6",
-    "release.py": "578e9428e14dc8e4ec567ec682b982eea1a108d4037b037a51ab4e9aae29ea70",
+    "painel.py": "1239893d974a367548cdfd7bed93933fcd21ecbe8c59631f1a8cc97f7466d7c9",
+    "privacidade.py": "e1d5f2e0283c6bce9c050068b5b5a721d0dbbfaa3b8cf52a3a76f9b228720ba9",
+    "projeto.py": "9b4cab1cf4d4c6e677e634f2dbcd92a6bd7123ae26d730f88000775200506508",
+    "release.py": "38706841c741b6198e7e8ead226b64bdbacea31de93a3fa421bbb106f34c2b02",
     "test_browser.cjs": "f56b1c0b7abf96fd6dc11cabd835de72bec4a6ed2b3d96c97bd239936d90f6af",
-    "test_release.py": "2f9256cd588fcd42cb062043c4d0d0ff917c55462903227899e22b493400d01d"
+    "test_privacidade.cjs": "ae9db86ff674a08ac861a521455ef4c04fa2c72c0a0d902f3df883957b525f89",
+    "test_privacidade.py": "7ca9beb1b86ceac12fe90b894f3b6dadf2f749b5531ed6e54abdfc3edc0889d2",
+    "test_release.py": "84fd60f104e25f762f5c2f49c883ed36a836b29bd5a5b1d9348347942241e753"
 }
 
 
@@ -40,8 +43,8 @@ def main():
     print('Integridade OK',folder.name,flush=True)
     def test(*args,**kw):
         subprocess.run(args,check=True,cwd=folder,timeout=210,**kw)
-    test('python3','-B','-m','unittest','test_release')
-    for code in ('painel.js','test_browser.cjs'):
+    test('python3','-B','-m','unittest','test_release','test_privacidade')
+    for code in ('painel.js','test_browser.cjs','test_privacidade.cjs'):
         test('node','--check',code)
 
 

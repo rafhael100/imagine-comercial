@@ -14,7 +14,7 @@ def integrar(raw):
     if [a.arg for a in entry.args.args]!='service app path read origin cookies body query'.split():
         raise ValueError('Conferir a rota autenticada')
     block=['SITES4_STYLE='+repr((HERE/'painel.css').read_text()),'SITES4_UI='+repr((HERE/'painel.js').read_text())]
-    block.extend((HERE/name).read_text() for name in ('projeto.py','painel.py'))
+    block.extend((HERE/name).read_text() for name in ('privacidade.py','projeto.py','painel.py'))
     lines=src.splitlines(keepends=True)
     lines.insert(entry.body[0].lineno-1,
         "    if app=='sites' and ENV56=='dev' and not PROD56:\n"

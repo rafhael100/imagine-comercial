@@ -5,7 +5,7 @@ import release
 
 class Release(TestCase):
     def test_integrity(self):
-        self.assertEqual(6,len(release.FILES))
+        self.assertEqual(7,len(release.FILES))
         for name,expected in release.FILES.items():
             self.assertEqual(expected,release.digest((release.HERE/name).read_bytes()))
 
