@@ -63,7 +63,7 @@ class SitesTrilhaDev:
         self.pg=self.pages[self.n] if self.n<len(self.pages) else {}
         self.key=(*self.scope,self.pid)
         self.approved=self.state=='Aprovado' and bool(self.pages)
-        self.ready=self.approved and self.data.get('checked')==self.rev
+        self.ready=self.approved and self.data.get('checked')==self.rev and SitesPrivacy.current(self.scope,self.pid,self.data)
         if self.pid and not self.pg and self.pages and self.tab in ('busca','previa'):self.n,self.pg=0,self.pages[0]
 
     def index(self,value,limit):
@@ -125,6 +125,7 @@ class SitesTrilhaDev:
                 domain=host
             if kind!='Landing page':
                 for page in self.pages:page.pop('form',None)
+            c['privacy']=SitesPrivacy.read(b,c.get('privacy',{}))
             c.update(name=txt('name',130),kind=kind,brief=txt('brief',900),goal=txt('goal',250),
                      offer=txt('offer',600),domain=domain,region=txt('region',130,True))
             event='Projeto criado' if op=='novo' else 'Briefing atualizado'
@@ -183,7 +184,9 @@ class SitesTrilhaDev:
             require(self.state=='Rascunho')
             check24(all(s[-1] for s in self.stages()[:4]),'Complete o briefing, a marca, as páginas e a busca antes de revisar.')
             confirm('preview')
-            d.update(state='Em revisão')
+            fingerprint=SitesPrivacy.check(self.scope,self.pid,c,self.rev)
+            check24(fingerprint,SitesPrivacy.missing)
+            d.update(state='Em revisão',privacy_review=fingerprint)
             event,dest='Prévia encaminhada para conferência no painel','revisao'
         elif op in ('ok','fix'):
             require(self.state=='Em revisão' and self.pages)
@@ -192,12 +195,14 @@ class SitesTrilhaDev:
                 event,dest='Ajustes solicitados','revisao'
             else:
                 confirm('confirm')
+                check24(SitesPrivacy.current(self.scope,self.pid,d),'Confira novamente a privacidade desta versão no briefing.')
                 d.update(state='Aprovado',approved=self.today)
                 event,dest='Prévia aprovada no Dev','entrega'
         elif op=='check':
             require(self.approved)
             check24(c.get('domain'),'Preencha o domínio no briefing e revise a nova versão.')
             for field in ('domain_ok','content_ok','privacy_ok'):confirm(field)
+            check24(SitesPrivacy.current(self.scope,self.pid,d),'Confira novamente a privacidade desta versão no briefing.')
             d['checked']=self.rev
             event,dest='Lista de entrega conferida','entrega'
         elif op=='ticket':
@@ -216,7 +221,7 @@ class SitesTrilhaDev:
             if c['pages']:
                 for field in ('headline','copy','benefits','cta','url'):c[field]=c['pages'][0][field]
             d.update(c=c,state='Rascunho',rev=self.rev+1)
-            for k in ('approved','checked','decision'):d.pop(k,None)
+            for k in ('approved','checked','decision','privacy_review'):d.pop(k,None)
         save24(db,self.scope,self.pid,self.version,event,d)
         db.commit()
         return self.link(dest,**({'page':i} if op in ('pagina','busca') else {}))

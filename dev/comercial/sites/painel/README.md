@@ -2,6 +2,16 @@
 
 Painel da Conta para [Sites Dev](https://sites-dev.imaginecomunica.com.br/via-conta/painel). Esta revisão depende da Conta Dev com a [PR #844](https://github.com/rafhael100/imagine-comercial/pull/844) na revisão a32c29e. O ponto de montagem é area24, após o acesso autenticado. Não há site estático alternativo, login novo ou migração do banco.
 
+## Candidato de privacidade para homologação
+
+Não executar os instaladores históricos sobre versões posteriores da Conta. Para integrar, reconciliar as bases do Comercial e do Portal. O modo de revisão é editorial. O Portal continua responsável pela contratação e pela entrega oficial.
+
+O briefing guarda responsável, contato público, finalidade, retenção e compartilhamento. Pendências aparecem na prévia. Os recursos previstos ficam desativados por padrão. A opção de leitura produz uma demonstração separada que guarda a escolha por até 90 dias e só lembra os ajustes permitidos. Não há envio de informações. Outras integrações aguardam adaptadores e testes próprios. Nenhuma política é preenchida com dados da Imagine por padrão.
+
+A aprovação e a conferência exigem o mesmo projeto, revisão, perfil e páginas. Um registro legado precisa ser atualizado para obter nova conferência. O HTML de leitura não executa scripts. A demonstração interativa nunca substitui a revisão da versão publicada.
+
+Testes locais na pasta do painel com `python3 -m unittest test_release test_privacidade` e `node test_privacidade.cjs` com Playwright e Chromium. As respostas de navegação são locais.
+
 ## Fluxo
 
 A visão geral orienta o cliente em sete etapas. O briefing define o formato e o domínio pretendido. O cliente descreve a marca, indica materiais autorizados por URL e organiza o conteúdo. Site completo admite páginas internas. One Page e Landing Page têm uma página. O formulário de campanha é ilustrativo.

@@ -30,12 +30,13 @@ def digest(b):
 
 
 FILES = {
-    "ensaios.py": "fac3f8537688db077d98f0c7ef7f9e4ac22f13065d9081dd759361b7f3c7185f",
-    "integrar.py": "51d86f5f2294e8e25c203f6c980601998826309937c565678e8b84818871929d",
+    "ensaios.py": "d3aee6f0ede4d7df0ace4dabe66d05f0e65dc5a7c7585e6cc0a212aaab50d28c",
+    "integrar.py": "21072373b00ef5c9709920d4b4c2f4fd1a6b76a0d5902881e223b58e38cea1c6",
     "painel.css": "ade3de485d206bcaced984b0cb808ae847bb6d514fed0d8de8f48be1f6231d19",
     "painel.js": "fe21c80ea82907c3a7edae63cb94917f0959861fdd7ed50d847aeb92feffee38",
-    "painel.py": "989a93fe4d0bc2ea10581c56a564f504ee8bbb24ff0779ef0caea7f58beef725",
-    "projeto.py": "b2e4961e28039464362c93fd0e11ad809a61e32e079a7c65919122b680c99cb6"
+    "painel.py": "1239893d974a367548cdfd7bed93933fcd21ecbe8c59631f1a8cc97f7466d7c9",
+    "privacidade.py": "e1d5f2e0283c6bce9c050068b5b5a721d0dbbfaa3b8cf52a3a76f9b228720ba9",
+    "projeto.py": "9b4cab1cf4d4c6e677e634f2dbcd92a6bd7123ae26d730f88000775200506508"
 }
 ROUTE='/servicos/seo/'
 

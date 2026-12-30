@@ -38,7 +38,9 @@ def exercise(g):
         deny(lambda:call('',dict(proof=proof,op='novo'),'https://example.invalid'))
         deny(lambda:call('t=paginas&t=marca'))
         brief=dict(kind='Site completo',name='Ateliê Ipê',goal='Receber orçamentos',offer='Móveis sob medida',
-                   region='Fortaleza',brief='Pessoas reformando a casa',domain='atelie.example.test')
+                   region='Fortaleza',brief='Pessoas reformando a casa',domain='atelie.example.test',
+                   priv_owner='Ateliê Ipê',priv_email='dados@atelie.example.test',priv_use='Leitura sem coleta',
+                   priv_keep='Não armazena dados',priv_share='Sem compartilhamento',priv_mode='essenciais')
         for val in ('http://teste.example','https://x@y.test','::','localhost','a.test/caminho'):
             post('novo',allowed=False,**{**brief,'domain':val})
         pid=post('novo',**brief)['p']
@@ -85,6 +87,7 @@ def exercise(g):
         blobs=[base64.b64decode(x) for x in re.findall('data-file="([^"]+)"',h)]
         assert len(blobs)==4 and blobs[0].startswith(b'%PDF-') and json.loads(blobs[1])['versao']==11
         for f in blobs[2:]:
+            assert 'Política de Privacidade'.encode() in f and 'Preferências de cookies'.encode() in f
             assert all(b not in f for b in (b'<script',b'<form',b'<style',b'cliente@example',proof.encode()))
         post('check',15,pid,allowed=False,domain_ok='sim')
         post('check',15,pid,domain_ok='sim',content_ok='sim',privacy_ok='sim')
@@ -118,7 +121,8 @@ def exercise(g):
         with g['openPanel24']() as db:
             g['save24'](db,(g['O'],g['P'],'sites'),legacy,0,'Legado',dict(state='Aprovado',rev=1,c=dict(**page,kind='Onepage',name='Antigo',color='#333333',brief='Teste')))
         assert 'Sua casa' in get('legado',i=legacy)
-        assert 'Baixar página 1 em HTML' in get(t='arquivos',p=legacy)
+        assert 'Baixar página 1 em HTML' not in get(t='arquivos',p=legacy)
+        assert 'Privacidade pendente' in get(t='entrega',p=legacy)
         assert 'Antigo' in get(i=legacy,edit='1')
         assert 'data-seo-client="3"' in g['area24'](service,'seo','painel',True,g['ORIGIN']['seo'],g['AUTH']+'='+cookie,'','')[0]
     return docs
